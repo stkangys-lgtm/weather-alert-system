@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T11:47:21+09:00",
+  "updated_at": "2026-11-30T12:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -39,7 +39,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -68,7 +68,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -97,7 +97,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -120,13 +120,13 @@
           "phenomenon": "강풍",
           "level": "주의보",
           "areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)",
+            "강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)",
             "울릉도.독도"
           ],
-          "announced_at": "202611301100",
+          "announced_at": "202611301210",
           "effective_at": "202611301300",
           "matched_areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
+            "강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
           ]
         }
       ],
@@ -136,7 +136,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -165,7 +165,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -188,7 +188,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -217,7 +217,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -246,7 +246,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -275,7 +275,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -304,7 +304,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -333,7 +333,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -356,7 +356,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -385,7 +385,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -414,7 +414,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -443,7 +443,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -472,7 +472,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -498,7 +498,7 @@
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)",
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
           ],
-          "announced_at": "202611301100",
+          "announced_at": "202611301210",
           "effective_at": "202611301300",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
@@ -512,7 +512,7 @@
           "areas": [
             "경상북도(영양산지, 봉화산지, 울진평지, 울진산지)"
           ],
-          "announced_at": "202611301100",
+          "announced_at": "202611301210",
           "effective_at": "202611301300",
           "matched_areas": [
             "경상북도(영양산지, 봉화산지, 울진평지, 울진산지)"
@@ -525,7 +525,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -548,13 +548,13 @@
           "phenomenon": "강풍",
           "level": "주의보",
           "areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)",
+            "강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)",
             "울릉도.독도"
           ],
-          "announced_at": "202611301100",
+          "announced_at": "202611301210",
           "effective_at": "202611301300",
           "matched_areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
+            "강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
           ]
         },
         {
@@ -566,24 +566,10 @@
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)",
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
           ],
-          "announced_at": "202611301100",
+          "announced_at": "202611301210",
           "effective_at": "202611301300",
           "matched_areas": [
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)"
-          ]
-        },
-        {
-          "kind": "예비특보",
-          "title": "11월 30일 오후(12시~18시)",
-          "phenomenon": "11월 30일 오후(12시~18시)",
-          "level": "예비특보",
-          "areas": [
-            "강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
-          ],
-          "announced_at": "202611301100",
-          "effective_at": "202611301300",
-          "matched_areas": [
-            "강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
           ]
         }
       ],
@@ -593,7 +579,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -616,7 +602,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -639,7 +625,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1100",
+      "observation_id": "20261130-1200",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -665,8 +651,8 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-11-30T11:47:21+09:00",
-  "last_change_at": "2026-11-30T11:47:21+09:00",
+  "last_success_at": "2026-11-30T12:47:21+09:00",
+  "last_change_at": "2026-11-30T12:47:21+09:00",
   "last_changes": [
     {
       "site_name": "청정고원 스포츠센터",
@@ -677,7 +663,7 @@
         "강풍"
       ],
       "reasons": [
-        "강풍주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
+        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
       ]
     },
     {
@@ -731,7 +717,7 @@
       "to_level": "해제",
       "categories": [],
       "reasons": [
-        "11월 30일 밤(18시~24시) · 경상북도(울진평지)"
+        "11월 30일 밤(18시~24시) · 경상북도(영양산지, 봉화산지, 울진평지, 울진산지)"
       ]
     },
     {
@@ -743,7 +729,7 @@
         "강풍"
       ],
       "reasons": [
-        "강풍주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
+        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
       ]
     },
     {
@@ -756,18 +742,6 @@
       ],
       "reasons": [
         "건조주의보 · 강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "예비특보 발표",
-      "from_level": null,
-      "to_level": "예비특보",
-      "categories": [
-        "11월 30일 오후(12시~18시)"
-      ],
-      "reasons": [
-        "11월 30일 오후(12시~18시) · 강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
       ]
     },
     {
