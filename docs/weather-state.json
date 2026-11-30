@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T17:47:22+09:00",
+  "updated_at": "2026-11-30T19:36:40+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,12 +10,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
         }
       ],
       "legal_signals": [
@@ -39,12 +54,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
         }
       ],
       "legal_signals": [
@@ -68,12 +98,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -97,7 +142,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "11/30(월)",
@@ -108,6 +153,21 @@
           "date": "12/1(화)",
           "kind": "강풍 유의 예상",
           "detail": "최대풍속 10.2m/s"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
         }
       ],
       "legal_signals": [
@@ -147,12 +207,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -176,8 +251,24 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -199,12 +290,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -228,12 +334,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비/흐리고 한때 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -257,12 +378,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -286,12 +422,32 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/8(화)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -315,12 +471,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -344,8 +515,24 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -367,12 +554,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -396,12 +598,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비/흐리고 한때 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -425,12 +642,32 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/8(화)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -454,12 +691,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
         }
       ],
       "legal_signals": [
@@ -483,8 +735,24 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -536,8 +804,34 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/8(화)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/9(수)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -590,8 +884,24 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -613,8 +923,24 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
-      "forecast_risks": [],
+      "observation_id": "20261130-1800",
+      "forecast_risks": [
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 80%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -636,12 +962,27 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1700",
+      "observation_id": "20261130-1800",
       "forecast_risks": [
         {
           "date": "12/3(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/5(토)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -662,19 +1003,115 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-11-30T17:47:22+09:00",
-  "last_change_at": "2026-11-30T17:47:22+09:00",
+  "last_success_at": "2026-11-30T19:36:40+09:00",
+  "last_change_at": "2026-11-30T19:36:40+09:00",
   "last_changes": [
     {
-      "site_name": "청정고원 스포츠센터",
+      "site_name": "오리온 진천신공장",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "정상",
       "categories": [
-        "강풍 유의 예상"
+        "강수 예상"
       ],
       "reasons": [
-        "11/30(월) 최대풍속 10.2m/s"
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천신공장",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천신공장",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천 기숙사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천 기숙사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천 기숙사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "연희·연남동 공공주택",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "연희·연남동 공공주택",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "연희·연남동 공공주택",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 60%"
       ]
     },
     {
@@ -683,10 +1120,130 @@
       "from_level": null,
       "to_level": "정상",
       "categories": [
-        "강풍 유의 예상"
+        "강수 예상"
       ],
       "reasons": [
-        "12/1(화) 최대풍속 10.2m/s"
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "LX 논현 업무시설",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "LX 논현 업무시설",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "LX 논현 업무시설",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "양산 부산대병원",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "양산 부산대병원",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "양산 부산대병원",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/7(월) 흐리고 비 예보, 강수확률 최고 80%"
+      ]
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/5(토) 흐리고 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/6(일) 흐리고 비 예보, 강수확률 최고 60%"
       ]
     }
   ]
