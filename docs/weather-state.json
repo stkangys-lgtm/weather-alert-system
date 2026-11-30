@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:47:17+09:00",
+  "updated_at": "2026-11-30T17:47:22+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -39,7 +39,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -68,7 +68,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -97,8 +97,19 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
-      "forecast_risks": [],
+      "observation_id": "20261130-1700",
+      "forecast_risks": [
+        {
+          "date": "11/30(월)",
+          "kind": "강풍 유의 예상",
+          "detail": "최대풍속 10.2m/s"
+        },
+        {
+          "date": "12/1(화)",
+          "kind": "강풍 유의 예상",
+          "detail": "최대풍속 10.2m/s"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -136,7 +147,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -165,7 +176,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -188,7 +199,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -217,7 +228,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -246,7 +257,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -275,7 +286,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -304,7 +315,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -333,7 +344,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -356,7 +367,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -385,7 +396,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -414,7 +425,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -443,7 +454,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -472,7 +483,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -525,7 +536,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -579,7 +590,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -602,7 +613,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -625,7 +636,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261130-1600",
+      "observation_id": "20261130-1700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -651,117 +662,31 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-11-30T16:47:17+09:00",
-  "last_change_at": "2026-11-30T15:47:22+09:00",
+  "last_success_at": "2026-11-30T17:47:22+09:00",
+  "last_change_at": "2026-11-30T17:47:22+09:00",
   "last_changes": [
     {
       "site_name": "청정고원 스포츠센터",
-      "type": "기상특보 발효",
+      "type": "새 예보 위험",
       "from_level": null,
-      "to_level": "주의보",
+      "to_level": "정상",
       "categories": [
-        "강풍"
+        "강풍 유의 예상"
       ],
       "reasons": [
-        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
+        "11/30(월) 최대풍속 10.2m/s"
       ]
     },
     {
       "site_name": "청정고원 스포츠센터",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
-      ]
-    },
-    {
-      "site_name": "후포 공공하수처리",
-      "type": "기상특보 발효",
+      "type": "새 예보 위험",
       "from_level": null,
-      "to_level": "주의보",
+      "to_level": "정상",
       "categories": [
-        "건조"
+        "강풍 유의 예상"
       ],
       "reasons": [
-        "건조주의보 · 경상북도(영덕, 포항, 울진평지, 울진산지)"
-      ]
-    },
-    {
-      "site_name": "후포 공공하수처리",
-      "type": "예비특보 발표",
-      "from_level": null,
-      "to_level": "예비특보",
-      "categories": [
-        "11월 30일 밤(18시~24시)"
-      ],
-      "reasons": [
-        "11월 30일 밤(18시~24시) · 경상북도(영양산지, 봉화산지, 울진평지, 울진산지)"
-      ]
-    },
-    {
-      "site_name": "후포 공공하수처리",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "건조주의보 · 경상북도(영덕, 포항, 울진평지, 울진산지)"
-      ]
-    },
-    {
-      "site_name": "후포 공공하수처리",
-      "type": "예비특보 변경",
-      "from_level": "예비특보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "11월 30일 밤(18시~24시) · 경상북도(영양산지, 봉화산지, 울진평지, 울진산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 발효",
-      "from_level": null,
-      "to_level": "주의보",
-      "categories": [
-        "강풍"
-      ],
-      "reasons": [
-        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 발효",
-      "from_level": null,
-      "to_level": "주의보",
-      "categories": [
-        "건조"
-      ],
-      "reasons": [
-        "건조주의보 · 강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "강풍주의보 · 강원도(태백, 동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선평지, 정선산지, 홍천산지, 인제산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "건조주의보 · 강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 강릉평지, 강릉산지)"
+        "12/1(화) 최대풍속 10.2m/s"
       ]
     }
   ]
