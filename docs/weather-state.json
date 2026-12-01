@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T04:17:23+09:00",
+  "updated_at": "2026-12-02T04:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -54,7 +54,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -98,7 +98,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -147,7 +147,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -196,7 +196,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -245,7 +245,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -294,7 +294,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -343,7 +343,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -387,7 +387,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -431,7 +431,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -480,7 +480,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -529,7 +529,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -568,7 +568,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -617,7 +617,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -661,7 +661,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -710,7 +710,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -754,7 +754,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -809,7 +809,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -874,7 +874,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -913,7 +913,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -952,7 +952,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261202-0300",
+      "observation_id": "20261202-0400",
       "forecast_risks": [
         {
           "date": "12/2(수)",
@@ -998,7 +998,7 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-02T04:17:23+09:00",
+  "last_success_at": "2026-12-02T04:47:21+09:00",
   "last_change_at": "2026-12-02T04:17:23+09:00",
   "last_changes": [
     {
