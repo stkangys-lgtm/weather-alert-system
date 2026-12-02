@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T06:47:21+09:00",
+  "updated_at": "2026-12-03T07:47:24+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -12,9 +12,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
       ],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -55,14 +55,10 @@
       "weather_warnings_available": true
     },
     "오리온 진천 기숙사": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.8mm"
-      ],
-      "observation_id": "20261203-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -103,14 +99,10 @@
       "weather_warnings_available": true
     },
     "연희·연남동 공공주택": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261203-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -149,7 +141,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -188,7 +180,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -227,7 +219,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -268,14 +260,10 @@
       "weather_warnings_available": true
     },
     "군포복합개발": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261203-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -316,14 +304,10 @@
       "weather_warnings_available": true
     },
     "오리온수협 목포 김공장": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
-      ],
-      "observation_id": "20261203-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -361,7 +345,7 @@
       "reasons": [
         "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -402,14 +386,10 @@
       "weather_warnings_available": true
     },
     "화천군부대 시설공사": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261203-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -453,7 +433,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -492,7 +472,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -531,7 +511,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -572,9 +552,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -610,10 +590,14 @@
       "weather_warnings_available": true
     },
     "산솔면 하수처리장": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261203-0600",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.3mm"
+      ],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -654,10 +638,14 @@
       "weather_warnings_available": true
     },
     "단월정수장 시설공사": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261203-0600",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
+      ],
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -701,7 +689,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -740,7 +728,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -789,7 +777,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -828,7 +816,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -872,7 +860,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0600",
+      "observation_id": "20261203-0700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -908,23 +896,51 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-03T06:47:21+09:00",
-  "last_change_at": "2026-12-03T06:47:21+09:00",
+  "last_success_at": "2026-12-03T07:47:24+09:00",
+  "last_change_at": "2026-12-03T07:47:24+09:00",
   "last_changes": [
     {
-      "site_name": "오리온 진천신공장",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ]
-    },
-    {
       "site_name": "오리온 진천 기숙사",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "연희·연남동 공공주택",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "화천군부대 시설공사",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "산솔면 하수처리장",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -932,35 +948,11 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.8mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.3mm"
       ]
     },
     {
-      "site_name": "LX 논현 업무시설",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "반얀트리호텔 근생동",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "시흥능곡 주변도로",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "뇌죽천 하천재해예방",
+      "site_name": "단월정수장 시설공사",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -968,27 +960,7 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
-      ]
-    },
-    {
-      "site_name": "후포 공공하수처리",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "건조주의보 · 경상북도(영덕, 포항, 울진평지, 울진산지)"
-      ]
-    },
-    {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "건조주의보 · 강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 강릉평지)"
+        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
       ]
     }
   ]
