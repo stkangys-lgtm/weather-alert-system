@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T08:47:23+09:00",
+  "updated_at": "2026-12-03T09:47:32+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -51,14 +51,10 @@
       "weather_warnings_available": true
     },
     "오리온 진천 기숙사": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261203-0800",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -102,7 +98,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -141,7 +137,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -180,7 +176,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -219,7 +215,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -263,7 +259,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -302,7 +298,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -336,7 +332,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -375,7 +371,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -419,7 +415,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -458,7 +454,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -497,7 +493,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -536,7 +532,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -572,10 +568,14 @@
       "weather_warnings_available": true
     },
     "산솔면 하수처리장": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261203-0800",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.7mm"
+      ],
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -619,7 +619,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -663,7 +663,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -702,7 +702,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -751,7 +751,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -790,7 +790,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/3(목)",
@@ -834,7 +834,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261203-0800",
+      "observation_id": "20261203-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -870,39 +870,11 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-03T08:47:23+09:00",
-  "last_change_at": "2026-12-03T08:47:23+09:00",
+  "last_success_at": "2026-12-03T09:47:32+09:00",
+  "last_change_at": "2026-12-03T09:47:32+09:00",
   "last_changes": [
     {
-      "site_name": "오리온 진천신공장",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
       "site_name": "오리온 진천 기숙사",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ]
-    },
-    {
-      "site_name": "렉서스 동탄 네트워크",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "뇌죽천 하천재해예방",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
@@ -911,19 +883,15 @@
     },
     {
       "site_name": "산솔면 하수처리장",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "단월정수장 시설공사",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.7mm"
+      ]
     }
   ]
 }
