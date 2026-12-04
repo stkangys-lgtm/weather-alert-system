@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T16:47:25+09:00",
+  "updated_at": "2026-12-04T17:47:31+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -54,7 +54,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -98,7 +98,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -142,7 +142,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -186,7 +186,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -230,7 +230,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -274,7 +274,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -318,7 +318,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -332,6 +332,11 @@
         },
         {
           "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/8(화)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         }
@@ -357,7 +362,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -401,7 +406,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -445,7 +450,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -489,7 +494,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -533,7 +538,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -577,7 +582,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -591,6 +596,11 @@
         },
         {
           "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 80%"
+        },
+        {
+          "date": "12/8(화)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         }
@@ -616,7 +626,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -660,7 +670,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -704,7 +714,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -748,7 +758,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -792,7 +802,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -836,7 +846,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -880,7 +890,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261204-1600",
+      "observation_id": "20261204-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -921,177 +931,9 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-04T16:47:25+09:00",
-  "last_change_at": "2026-12-04T04:17:24+09:00",
+  "last_success_at": "2026-12-04T17:47:31+09:00",
+  "last_change_at": "2026-12-04T17:47:31+09:00",
   "last_changes": [
-    {
-      "site_name": "오리온 진천신공장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "오리온 진천신공장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "오리온 진천 기숙사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "오리온 진천 기숙사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "연희·연남동 공공주택",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "연희·연남동 공공주택",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "청정고원 스포츠센터",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "청정고원 스포츠센터",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비/흐리고 비/눈 예보, 강수확률 최고 80%"
-      ]
-    },
-    {
-      "site_name": "LX 논현 업무시설",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "LX 논현 업무시설",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "양산 부산대병원",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "양산 부산대병원",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "군포복합개발",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "군포복합개발",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
     {
       "site_name": "오리온수협 목포 김공장",
       "type": "새 예보 위험",
@@ -1101,59 +943,11 @@
         "강수 예상"
       ],
       "reasons": [
-        "12/9(수) 흐리고 비/흐리고 한때 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "렉서스 동탄 네트워크",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
         "12/8(화) 비 예보, 강수확률 최고 60%"
       ]
     },
     {
-      "site_name": "렉서스 동탄 네트워크",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "화천군부대 시설공사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/8(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "화천군부대 시설공사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 흐리고 비/흐리고 비/눈 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "반얀트리호텔 근생동",
+      "site_name": "뇌죽천 하천재해예방",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "정상",
