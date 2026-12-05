@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T04:47:17+09:00",
+  "updated_at": "2026-12-06T05:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -56,10 +56,14 @@
       "weather_warnings_available": true
     },
     "오리온 진천 기숙사": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261206-0400",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
+      ],
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -108,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -154,15 +158,19 @@
       "weather_warnings_available": true
     },
     "청정고원 스포츠센터": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261206-0400",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.2mm"
+      ],
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 80%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/7(월)",
@@ -203,14 +211,10 @@
       "weather_warnings_available": true
     },
     "LX 논현 업무시설": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261206-0400",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -259,12 +263,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 80%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/7(월)",
@@ -308,7 +312,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -357,7 +361,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -406,7 +410,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -455,13 +459,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -504,7 +503,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -553,12 +552,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 80%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/7(월)",
@@ -602,7 +601,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -651,7 +650,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -700,7 +699,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -749,12 +748,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 90%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/7(월)",
@@ -795,67 +794,10 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261206-0400",
-      "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 90%"
-        },
-        {
-          "date": "12/7(월)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/9(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
-      "legal_signals": [
-        {
-          "status": "데이터 부족",
-          "work_type": "site_profile",
-          "title": "현장 작업 프로필 미등록",
-          "article": "판정 전제정보",
-          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
-          "actions": [
-            "현장별 보유 설비와 작업 종류를 등록",
-            "매일 진행 작업을 확인"
-          ],
-          "source": "산업안전보건기준에 관한 규칙"
-        }
-      ],
-      "weather_warnings": [],
-      "weather_warnings_available": true
-    },
-    "동해안 바닷가 자동차길": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ],
-      "observation_id": "20261206-0400",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -900,11 +842,60 @@
       "weather_warnings": [],
       "weather_warnings_available": true
     },
+    "동해안 바닷가 자동차길": {
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261206-0500",
+      "forecast_risks": [
+        {
+          "date": "12/6(일)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/7(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/8(화)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/9(수)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/10(목)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        }
+      ],
+      "legal_signals": [
+        {
+          "status": "데이터 부족",
+          "work_type": "site_profile",
+          "title": "현장 작업 프로필 미등록",
+          "article": "판정 전제정보",
+          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
+          "actions": [
+            "현장별 보유 설비와 작업 종류를 등록",
+            "매일 진행 작업을 확인"
+          ],
+          "source": "산업안전보건기준에 관한 규칙"
+        }
+      ],
+      "weather_warnings": [],
+      "weather_warnings_available": true
+    },
     "풍각지구 정비사업": {
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -953,12 +944,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 90%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/7(월)",
@@ -1002,7 +993,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-0400",
+      "observation_id": "20261206-0500",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -1048,11 +1039,43 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-06T04:47:17+09:00",
-  "last_change_at": "2026-12-06T04:47:17+09:00",
+  "last_success_at": "2026-12-06T05:47:21+09:00",
+  "last_change_at": "2026-12-06T05:47:21+09:00",
   "last_changes": [
     {
+      "site_name": "오리온 진천 기숙사",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
+      ]
+    },
+    {
       "site_name": "청정고원 스포츠센터",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.2mm"
+      ]
+    },
+    {
+      "site_name": "LX 논현 업무시설",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "후포 공공하수처리",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
@@ -1061,15 +1084,11 @@
     },
     {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ]
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
     }
   ]
 }
