@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T16:47:19+09:00",
+  "updated_at": "2026-12-05T17:47:27+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -12,9 +12,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 6.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -65,9 +65,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.7mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.1mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -113,14 +113,10 @@
       "weather_warnings_available": true
     },
     "연희·연남동 공공주택": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261205-1600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -171,9 +167,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.2mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.7mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -198,7 +194,7 @@
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
+          "detail": "비/비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -224,9 +220,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 11.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -272,14 +268,10 @@
       "weather_warnings_available": true
     },
     "양산 부산대병원": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
-      ],
-      "observation_id": "20261205-1600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -330,9 +322,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.7mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.9mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -381,7 +373,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -451,9 +443,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 4.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -504,9 +496,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 4.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -557,9 +549,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 9.3mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.7mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -610,14 +602,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 9.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 70%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/6(일)",
@@ -663,9 +655,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -716,9 +708,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -769,9 +761,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 7.9mm"
+        "시스템 선제알림(주의) · 시간당 강우 7.6mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -822,14 +814,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.9mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 70%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/6(일)",
@@ -875,14 +867,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 10.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 8.5mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 70%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/6(일)",
@@ -928,9 +920,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 6.5mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -976,14 +968,10 @@
       "weather_warnings_available": true
     },
     "풍각지구 정비사업": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
-      ],
-      "observation_id": "20261205-1600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1034,14 +1022,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 70%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/6(일)",
@@ -1087,9 +1075,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 4.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.5mm"
       ],
-      "observation_id": "20261205-1600",
+      "observation_id": "20261205-1700",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1135,42 +1123,32 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-05T16:47:19+09:00",
-  "last_change_at": "2026-12-05T16:47:19+09:00",
+  "last_success_at": "2026-12-05T17:47:27+09:00",
+  "last_change_at": "2026-12-05T17:47:27+09:00",
   "last_changes": [
     {
-      "site_name": "양산 부산대병원",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
-      ]
-    },
-    {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "기상특보 발효",
-      "from_level": null,
-      "to_level": "주의보",
-      "categories": [
-        "강풍"
-      ],
-      "reasons": [
-        "강풍주의보 · 전남광주통합시(여수, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 구례산간, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부, 흑산도.홍도)"
-      ]
-    },
-    {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
+      "site_name": "연희·연남동 공공주택",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
       "categories": [],
-      "reasons": [
-        "강풍주의보 · 전남광주통합시(여수, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 구례산간, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부, 흑산도.홍도)"
-      ]
+      "reasons": []
+    },
+    {
+      "site_name": "양산 부산대병원",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "풍각지구 정비사업",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
     }
   ]
 }
