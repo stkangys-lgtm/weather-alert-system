@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T10:47:21+09:00",
+  "updated_at": "2026-12-05T11:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -59,7 +59,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -108,7 +108,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -157,7 +157,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -206,7 +206,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -255,7 +255,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -304,7 +304,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -355,9 +355,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.7mm"
       ],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -425,7 +425,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -474,7 +474,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -523,7 +523,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -572,7 +572,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -621,7 +621,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -667,10 +667,14 @@
       "weather_warnings_available": true
     },
     "뇌죽천 하천재해예방": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261205-1000",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+      ],
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -719,7 +723,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -768,7 +772,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -817,7 +821,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -866,7 +870,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -915,7 +919,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -964,7 +968,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-1000",
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1010,10 +1014,14 @@
       "weather_warnings_available": true
     },
     "송산그린시티 용수공급시설": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261205-1000",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ],
+      "observation_id": "20261205-1100",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1059,11 +1067,11 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-05T10:47:21+09:00",
-  "last_change_at": "2026-12-05T10:47:21+09:00",
+  "last_success_at": "2026-12-05T11:47:21+09:00",
+  "last_change_at": "2026-12-05T11:47:21+09:00",
   "last_changes": [
     {
-      "site_name": "오리온수협 목포 김공장",
+      "site_name": "뇌죽천 하천재해예방",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -1071,29 +1079,19 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ]
     },
     {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "기상특보 발효",
-      "from_level": null,
-      "to_level": "주의보",
+      "site_name": "송산그린시티 용수공급시설",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
       "categories": [
-        "강풍"
+        "호우"
       ],
       "reasons": [
-        "강풍주의보 · 전남광주통합시(영암, 함평, 목포, 신안(흑산면 제외), 진도, 영광(낙월면 제외), 영광낙월면, 해남북부, 해남남부, 무안북부, 무안남부)"
-      ]
-    },
-    {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "예비특보 변경",
-      "from_level": "예비특보",
-      "to_level": "해제",
-      "categories": [],
-      "reasons": [
-        "12월 05일 오후(12시~18시) · 전남광주통합시(여수, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 구례산간, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ]
     }
   ]
