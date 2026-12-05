@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T08:47:19+09:00",
+  "updated_at": "2026-12-05T09:47:22+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -59,7 +59,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -108,7 +108,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -157,7 +157,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -206,7 +206,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -255,7 +255,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -304,7 +304,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -353,7 +353,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -402,13 +402,12 @@
           "phenomenon": "12월 05일 오후(12시~18시)",
           "level": "예비특보",
           "areas": [
-            "서해5도(백령도.대청도)",
             "충청남도(태안, 당진, 서산, 서천, 보령(도서제외), 보령도서, 홍성서부)",
             "전북자치도(고창, 김제, 부안(위도면 제외), 부안위도면, 군산(옥도면 제외), 군산옥도면(어청도 제외), 군산어청도)",
             "제주도(추자도, 제주시서부, 제주시북부, 제주시동부, 서귀포시서부, 서귀포시남부, 서귀포시동부)",
             "전남광주통합시(여수, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 구례산간, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
           ],
-          "announced_at": "202612050800",
+          "announced_at": "202612050930",
           "effective_at": "202612051100",
           "matched_areas": [
             "전남광주통합시(여수, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 구례산간, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
@@ -421,7 +420,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -470,7 +469,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -519,7 +518,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -568,7 +567,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -617,7 +616,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -666,7 +665,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -715,7 +714,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -764,7 +763,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -813,7 +812,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -862,7 +861,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -911,7 +910,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -960,7 +959,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1009,7 +1008,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261205-0800",
+      "observation_id": "20261205-0900",
       "forecast_risks": [
         {
           "date": "12/5(토)",
@@ -1055,21 +1054,9 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-05T08:47:19+09:00",
-  "last_change_at": "2026-12-05T08:47:19+09:00",
+  "last_success_at": "2026-12-05T09:47:22+09:00",
+  "last_change_at": "2026-12-05T09:47:22+09:00",
   "last_changes": [
-    {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/9(수) 비 예보, 강수확률 최고 60%"
-      ]
-    },
     {
       "site_name": "오리온수협 목포 김공장",
       "type": "예비특보 발표",
