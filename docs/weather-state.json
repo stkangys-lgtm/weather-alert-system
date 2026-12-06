@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T15:47:18+09:00",
+  "updated_at": "2026-12-06T16:47:32+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -59,7 +59,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -108,7 +108,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -157,7 +157,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -206,7 +206,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -255,7 +255,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -304,7 +304,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -353,7 +353,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -402,7 +402,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -451,7 +451,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -495,7 +495,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -544,7 +544,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -593,7 +593,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -639,14 +639,10 @@
       "weather_warnings_available": true
     },
     "뇌죽천 하천재해예방": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ],
-      "observation_id": "20261206-1500",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -695,7 +691,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -744,7 +740,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -790,10 +786,14 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261206-1500",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+      ],
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -844,9 +844,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 8.0mm"
       ],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -895,7 +895,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -944,7 +944,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -993,7 +993,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1500",
+      "observation_id": "20261206-1600",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -1039,11 +1039,11 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-06T15:47:18+09:00",
-  "last_change_at": "2026-12-06T15:47:18+09:00",
+  "last_success_at": "2026-12-06T16:47:32+09:00",
+  "last_change_at": "2026-12-06T16:47:32+09:00",
   "last_changes": [
     {
-      "site_name": "오리온수협 목포 김공장",
+      "site_name": "뇌죽천 하천재해예방",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
@@ -1051,7 +1051,7 @@
       "reasons": []
     },
     {
-      "site_name": "뇌죽천 하천재해예방",
+      "site_name": "후포 공공하수처리",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -1059,7 +1059,7 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ]
     }
   ]
