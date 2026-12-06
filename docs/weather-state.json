@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:47:32+09:00",
+  "updated_at": "2026-12-06T17:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -59,7 +59,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -108,13 +108,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -157,7 +152,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -206,13 +201,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -255,7 +245,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -304,13 +294,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -353,20 +338,15 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 80%"
-        },
-        {
-          "date": "12/7(월)",
-          "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         },
         {
-          "date": "12/8(화)",
+          "date": "12/7(월)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         },
@@ -402,13 +382,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -451,7 +426,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -495,13 +470,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -544,7 +514,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -593,13 +563,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -642,7 +607,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -691,7 +656,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -716,7 +681,7 @@
         {
           "date": "12/10(목)",
           "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
+          "detail": "비/비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -740,7 +705,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -791,9 +756,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
       ],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -844,9 +809,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 8.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -895,7 +860,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -944,7 +909,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
         {
           "date": "12/6(일)",
@@ -993,13 +958,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261206-1600",
+      "observation_id": "20261206-1700",
       "forecast_risks": [
-        {
-          "date": "12/6(일)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/7(월)",
           "kind": "강수 예상",
@@ -1039,7 +999,7 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-06T16:47:32+09:00",
+  "last_success_at": "2026-12-06T17:47:21+09:00",
   "last_change_at": "2026-12-06T16:47:32+09:00",
   "last_changes": [
     {
