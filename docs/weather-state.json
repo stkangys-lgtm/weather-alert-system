@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T17:47:22+09:00",
+  "updated_at": "2026-12-07T18:53:46+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -12,9 +12,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 4.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -65,9 +65,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.8mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.1mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -118,9 +118,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 7.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -166,9 +166,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.8mm"
+        "시스템 선제알림(주의) · 시간당 강우 6.3mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -219,9 +219,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 4.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -267,9 +267,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.8mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -315,9 +315,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 10.9mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.4mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -361,7 +361,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -402,9 +402,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -455,9 +455,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -508,9 +508,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.7mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.3mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -556,9 +556,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 8.0mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -604,9 +604,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -647,10 +647,14 @@
       "weather_warnings_available": true
     },
     "뇌죽천 하천재해예방": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261207-1700",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
+      ],
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -691,9 +695,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.3mm"
+        "시스템 선제알림(주의) · 시간당 강우 4.9mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -744,9 +748,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.8mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -797,9 +801,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 6.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 5.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -850,9 +854,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -903,9 +907,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -951,9 +955,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -1004,9 +1008,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 5.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ],
-      "observation_id": "20261207-1700",
+      "observation_id": "20261207-1800",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -1047,39 +1051,19 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-07T17:47:22+09:00",
-  "last_change_at": "2026-12-07T17:47:22+09:00",
+  "last_success_at": "2026-12-07T18:53:46+09:00",
+  "last_change_at": "2026-12-07T18:53:46+09:00",
   "last_changes": [
     {
       "site_name": "뇌죽천 하천재해예방",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "산솔면 하수처리장",
-      "type": "새 예보 위험",
-      "from_level": null,
+      "type": "위험 상승",
+      "from_level": "정상",
       "to_level": "주의",
       "categories": [
-        "강수 예상"
+        "호우"
       ],
       "reasons": [
-        "12/11(금) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "단월정수장 시설공사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "주의",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/11(금) 비 예보, 강수확률 최고 60%"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ]
     }
   ]
