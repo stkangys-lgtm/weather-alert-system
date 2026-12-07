@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T10:29:09+09:00",
+  "updated_at": "2026-12-07T11:17:20+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -59,7 +59,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -108,7 +108,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -157,7 +157,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -206,7 +206,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -255,7 +255,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -299,7 +299,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -348,7 +348,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -387,7 +387,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -436,7 +436,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -487,9 +487,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.1mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.3mm"
       ],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -538,7 +538,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -587,7 +587,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -636,7 +636,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -685,7 +685,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -729,7 +729,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -770,14 +770,10 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261207-0900",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -830,7 +826,7 @@
       "reasons": [
         "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -879,7 +875,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -923,7 +919,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -972,7 +968,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261207-0900",
+      "observation_id": "20261207-1000",
       "forecast_risks": [
         {
           "date": "12/7(월)",
@@ -1018,37 +1014,13 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-07T10:29:09+09:00",
-  "last_change_at": "2026-12-07T09:47:30+09:00",
+  "last_success_at": "2026-12-07T11:17:20+09:00",
+  "last_change_at": "2026-12-07T11:17:20+09:00",
   "last_changes": [
     {
-      "site_name": "반얀트리호텔 근생동",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.1mm"
-      ]
-    },
-    {
       "site_name": "후포 공공하수처리",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ]
-    },
-    {
-      "site_name": "풍각지구 정비사업",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
+      "type": "위험 해제",
+      "from_level": "주의",
       "to_level": "정상",
       "categories": [],
       "reasons": []
