@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:47:24+09:00",
+  "updated_at": "2026-12-09T04:05:04+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,13 +10,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -26,6 +21,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -49,13 +49,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -65,6 +60,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비/비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -88,7 +88,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -124,19 +124,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.4mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
       ],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
-          "detail": "눈/비/비/눈 예보, 강수확률 최고 60%"
+          "detail": "눈/비/눈 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/10(목)",
@@ -147,6 +142,16 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비/비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 눈/흐리고 비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/15(화)",
+          "kind": "강수 예상",
+          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -165,17 +170,17 @@
       ],
       "weather_warnings": [
         {
-          "kind": "예비특보",
-          "title": "12월 09일 새벽(00시~06시)",
-          "phenomenon": "12월 09일 새벽(00시~06시)",
-          "level": "예비특보",
+          "kind": "기상특보",
+          "title": "대설주의보",
+          "phenomenon": "대설",
+          "level": "주의보",
           "areas": [
-            "강원도(태백, 동해산지, 삼척산지, 정선산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
           ],
-          "announced_at": "202612081700",
-          "effective_at": "202612081700",
+          "announced_at": "202612090400",
+          "effective_at": "202612090400",
           "matched_areas": [
-            "강원도(태백, 동해산지, 삼척산지, 정선산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
           ]
         }
       ],
@@ -185,7 +190,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -219,13 +224,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -235,6 +235,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -258,7 +263,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -292,7 +297,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -326,7 +331,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -360,7 +365,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -399,7 +404,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -430,20 +435,11 @@
       "weather_warnings_available": true
     },
     "포항~안동2 국도건설공사": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261208-1700",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -453,6 +449,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -476,7 +477,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -510,7 +511,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -544,13 +545,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -588,13 +584,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -604,6 +595,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -624,16 +620,15 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261208-1700",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+      ],
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -648,6 +643,11 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -671,13 +671,12 @@
           "phenomenon": "강풍",
           "level": "주의보",
           "areas": [
-            "서해5도(백령도.대청도)",
             "경상북도(영덕, 포항, 울진평지, 경주동부)",
             "전남광주통합시(흑산도.홍도)",
             "울릉도.독도"
           ],
-          "announced_at": "202612081700",
-          "effective_at": "202612081700",
+          "announced_at": "202612090400",
+          "effective_at": "202612090400",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 경주동부)"
           ]
@@ -686,20 +685,11 @@
       "weather_warnings_available": true
     },
     "동해안 바닷가 자동차길": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 2.5mm"
-      ],
-      "observation_id": "20261208-1700",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -714,6 +704,16 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "흐리고 눈/흐리고 비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/15(화)",
+          "kind": "강수 예상",
+          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -732,37 +732,28 @@
       ],
       "weather_warnings": [
         {
-          "kind": "예비특보",
-          "title": "12월 08일 밤(18시~24시)",
-          "phenomenon": "12월 08일 밤(18시~24시)",
-          "level": "예비특보",
+          "kind": "기상특보",
+          "title": "대설주의보",
+          "phenomenon": "대설",
+          "level": "주의보",
           "areas": [
-            "강원도(평창산지, 강릉산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
           ],
-          "announced_at": "202612081700",
-          "effective_at": "202612081700",
+          "announced_at": "202612090400",
+          "effective_at": "202612090400",
           "matched_areas": [
-            "강원도(평창산지, 강릉산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
           ]
         }
       ],
       "weather_warnings_available": true
     },
     "풍각지구 정비사업": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261208-1700",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -772,6 +763,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -792,16 +788,15 @@
       "weather_warnings_available": true
     },
     "영주 가흥정수장": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261208-1700",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261209-0300",
       "forecast_risks": [
-        {
-          "date": "12/8(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/9(수)",
           "kind": "강수 예상",
@@ -816,6 +811,11 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/17(목)",
+          "kind": "강수 예상",
+          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -839,7 +839,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261208-1700",
+      "observation_id": "20261209-0300",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -870,19 +870,67 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-08T17:47:24+09:00",
-  "last_change_at": "2026-12-08T17:47:24+09:00",
+  "last_success_at": "2026-12-09T04:05:04+09:00",
+  "last_change_at": "2026-12-09T04:05:04+09:00",
   "last_changes": [
     {
-      "site_name": "청정고원 스포츠센터",
-      "type": "예비특보 발표",
+      "site_name": "오리온 진천신공장",
+      "type": "새 예보 위험",
       "from_level": null,
-      "to_level": "예비특보",
+      "to_level": "정상",
       "categories": [
-        "12월 09일 새벽(00시~06시)"
+        "강수 예상"
       ],
       "reasons": [
-        "12월 09일 새벽(00시~06시) · 강원도(태백, 동해산지, 삼척산지, 정선산지)"
+        "12/17(목) 흐리고 한때 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "오리온 진천 기숙사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/17(목) 흐리고 한때 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "주의",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 흐리고 눈/흐리고 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "주의",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/15(화) 흐리고 눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "대설"
+      ],
+      "reasons": [
+        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
       ]
     },
     {
@@ -896,12 +944,72 @@
       ]
     },
     {
-      "site_name": "후포 공공하수처리",
+      "site_name": "양산 부산대병원",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/17(목) 흐리고 한때 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "포항~안동2 국도건설공사",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
       "categories": [],
       "reasons": []
+    },
+    {
+      "site_name": "포항~안동2 국도건설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/17(목) 흐리고 한때 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "단월정수장 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/17(목) 흐리고 한때 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "후포 공공하수처리",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
+      ]
+    },
+    {
+      "site_name": "후포 공공하수처리",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "주의",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/17(목) 흐리고 한때 비/눈 예보, 강수확률 최고 60%"
+      ]
     },
     {
       "site_name": "후포 공공하수처리",
@@ -916,15 +1024,57 @@
       ]
     },
     {
+      "site_name": "후포 공공하수처리",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "강풍주의보 · 경상북도(영덕, 포항, 울진평지, 경주동부)"
+      ]
+    },
+    {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "예비특보 발표",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "새 예보 위험",
       "from_level": null,
-      "to_level": "예비특보",
+      "to_level": "정상",
       "categories": [
-        "12월 08일 밤(18시~24시)"
+        "강수 예상"
       ],
       "reasons": [
-        "12월 08일 밤(18시~24시) · 강원도(평창산지, 강릉산지)"
+        "12/14(월) 흐리고 눈/흐리고 비/눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/15(화) 흐리고 눈 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "대설"
+      ],
+      "reasons": [
+        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
       ]
     },
     {
@@ -938,7 +1088,7 @@
       ]
     },
     {
-      "site_name": "영주 가흥정수장",
+      "site_name": "풍각지구 정비사업",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
