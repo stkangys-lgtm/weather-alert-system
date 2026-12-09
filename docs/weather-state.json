@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:47:22+09:00",
+  "updated_at": "2026-12-09T09:47:21+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -44,7 +44,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -78,7 +78,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -166,7 +166,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -200,7 +200,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -234,7 +234,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -268,7 +268,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -302,7 +302,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -336,7 +336,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -375,7 +375,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -409,7 +409,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -443,7 +443,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -477,7 +477,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -511,7 +511,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -550,7 +550,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -581,10 +581,14 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261209-0800",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -620,10 +624,14 @@
       "weather_warnings_available": true
     },
     "동해안 바닷가 자동차길": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261209-0800",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -677,7 +685,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -711,7 +719,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -750,7 +758,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-0800",
+      "observation_id": "20261209-0900",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -781,24 +789,32 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-09T08:47:22+09:00",
-  "last_change_at": "2026-12-09T08:47:22+09:00",
+  "last_success_at": "2026-12-09T09:47:21+09:00",
+  "last_change_at": "2026-12-09T09:47:21+09:00",
   "last_changes": [
     {
       "site_name": "후포 공공하수처리",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
     },
     {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
     }
   ]
 }
