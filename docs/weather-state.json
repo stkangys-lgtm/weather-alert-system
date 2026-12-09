@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T07:47:18+09:00",
+  "updated_at": "2026-12-10T08:47:22+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -12,9 +12,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -50,9 +50,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.4mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.6mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -88,9 +88,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -121,14 +121,14 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
           "kind": "강수 예상",
-          "detail": "눈/비/눈 예보, 강수확률 최고 60%"
+          "detail": "비/눈 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/11(금)",
@@ -175,9 +175,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -211,7 +211,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -247,9 +247,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.3mm"
+        "시스템 선제알림(주의) · 시간당 강우 2.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -283,7 +283,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -309,10 +309,14 @@
       "weather_warnings_available": true
     },
     "렉서스 동탄 네트워크": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0700",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -346,7 +350,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -398,9 +402,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.3mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.4mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -434,7 +438,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -460,14 +464,10 @@
       "weather_warnings_available": true
     },
     "시흥능곡 주변도로": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261210-0700",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -503,9 +503,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -539,12 +539,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
           "kind": "강수 예상",
-          "detail": "비/비/눈 예보, 강수확률 최고 60%"
+          "detail": "비 예보, 강수확률 최고 60%"
         },
         {
           "date": "12/11(금)",
@@ -575,9 +575,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.2mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.4mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -613,9 +613,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -646,9 +646,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -698,7 +698,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0700",
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -724,15 +724,19 @@
       "weather_warnings_available": true
     },
     "영주 가흥정수장": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0700",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
           "kind": "강수 예상",
-          "detail": "비/비/눈 예보, 강수확률 최고 60%"
+          "detail": "비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -753,14 +757,10 @@
       "weather_warnings_available": true
     },
     "송산그린시티 용수공급시설": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261210-0700",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-0800",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -791,51 +791,11 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-10T07:47:18+09:00",
-  "last_change_at": "2026-12-10T07:47:18+09:00",
+  "last_success_at": "2026-12-10T08:47:22+09:00",
+  "last_change_at": "2026-12-10T08:47:22+09:00",
   "last_changes": [
     {
-      "site_name": "오리온 진천신공장",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ]
-    },
-    {
-      "site_name": "청정고원 스포츠센터",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
-      ]
-    },
-    {
       "site_name": "렉서스 동탄 네트워크",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "포항~안동2 국도건설공사",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "단월정수장 시설공사",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -843,8 +803,36 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.2mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ]
+    },
+    {
+      "site_name": "시흥능곡 주변도로",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "영주 가흥정수장",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
+    },
+    {
+      "site_name": "송산그린시티 용수공급시설",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
     }
   ]
 }
