@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T10:47:32+09:00",
+  "updated_at": "2026-12-09T11:47:23+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -44,7 +44,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -78,7 +78,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -151,12 +151,12 @@
           "phenomenon": "대설",
           "level": "주의보",
           "areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
           ],
-          "announced_at": "202612091000",
+          "announced_at": "202612091100",
           "effective_at": "202612091200",
           "matched_areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
           ]
         }
       ],
@@ -166,7 +166,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -200,7 +200,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -234,7 +234,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -268,7 +268,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -302,7 +302,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -336,7 +336,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -375,7 +375,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -409,7 +409,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -443,7 +443,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -474,10 +474,14 @@
       "weather_warnings_available": true
     },
     "뇌죽천 하천재해예방": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261209-1000",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -511,7 +515,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -550,7 +554,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -581,10 +585,14 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261209-1000",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ],
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -620,10 +628,14 @@
       "weather_warnings_available": true
     },
     "동해안 바닷가 자동차길": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261209-1000",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -662,12 +674,12 @@
           "phenomenon": "대설",
           "level": "주의보",
           "areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
           ],
-          "announced_at": "202612091000",
+          "announced_at": "202612091100",
           "effective_at": "202612091200",
           "matched_areas": [
-            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+            "강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
           ]
         }
       ],
@@ -677,7 +689,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -711,7 +723,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -750,7 +762,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261209-1000",
+      "observation_id": "20261209-1100",
       "forecast_risks": [
         {
           "date": "12/9(수)",
@@ -781,8 +793,8 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-09T10:47:32+09:00",
-  "last_change_at": "2026-12-09T10:47:32+09:00",
+  "last_success_at": "2026-12-09T11:47:23+09:00",
+  "last_change_at": "2026-12-09T11:47:23+09:00",
   "last_changes": [
     {
       "site_name": "청정고원 스포츠센터",
@@ -793,7 +805,7 @@
         "대설"
       ],
       "reasons": [
-        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
       ]
     },
     {
@@ -807,20 +819,40 @@
       ]
     },
     {
+      "site_name": "뇌죽천 하천재해예방",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
+    },
+    {
       "site_name": "후포 공공하수처리",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ]
     },
     {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
     },
     {
       "site_name": "동해안 바닷가 자동차길",
@@ -831,7 +863,7 @@
         "대설"
       ],
       "reasons": [
-        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지, 양구산지)"
+        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 양양산지, 강릉산지, 정선산지)"
       ]
     },
     {
