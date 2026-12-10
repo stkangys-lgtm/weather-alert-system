@@ -1,20 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:47:21+09:00",
+  "updated_at": "2026-12-10T10:47:22+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
   "warning_collection_status": "healthy",
   "sites": {
     "오리온 진천신공장": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
-      ],
-      "observation_id": "20261210-0900",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -50,9 +46,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
       ],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -90,7 +86,7 @@
       "reasons": [
         "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -123,7 +119,7 @@
       "reasons": [
         "시스템 선제알림(주의) · 시간당 강우 1.2mm"
       ],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -160,8 +156,8 @@
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)",
             "경상북도(봉화산지)"
           ],
-          "announced_at": "202612100900",
-          "effective_at": "202612101100",
+          "announced_at": "202612101000",
+          "effective_at": "202612101200",
           "matched_areas": [
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)"
           ]
@@ -177,7 +173,7 @@
       "reasons": [
         "시스템 선제알림(주의) · 시간당 강우 1.0mm"
       ],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -211,7 +207,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -242,10 +238,14 @@
       "weather_warnings_available": true
     },
     "군포복합개발": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0900",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
+      ],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -279,7 +279,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -308,7 +308,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -339,10 +339,14 @@
       "weather_warnings_available": true
     },
     "화천군부대 시설공사": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0900",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -379,8 +383,8 @@
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)",
             "경상북도(봉화산지)"
           ],
-          "announced_at": "202612100900",
-          "effective_at": "202612101100",
+          "announced_at": "202612101000",
+          "effective_at": "202612101200",
           "matched_areas": [
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)"
           ]
@@ -389,14 +393,10 @@
       "weather_warnings_available": true
     },
     "반얀트리호텔 근생동": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261210-0900",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -430,7 +430,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -456,14 +456,10 @@
       "weather_warnings_available": true
     },
     "시흥능곡 주변도로": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261210-0900",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -494,10 +490,14 @@
       "weather_warnings_available": true
     },
     "뇌죽천 하천재해예방": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0900",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -528,14 +528,10 @@
       "weather_warnings_available": true
     },
     "산솔면 하수처리장": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261210-0900",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -569,7 +565,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -605,9 +601,9 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 3.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 3.5mm"
       ],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -633,10 +629,14 @@
       "weather_warnings_available": true
     },
     "동해안 바닷가 자동차길": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261210-0900",
+      "level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ],
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -673,8 +673,8 @@
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)",
             "경상북도(봉화산지)"
           ],
-          "announced_at": "202612100900",
-          "effective_at": "202612101100",
+          "announced_at": "202612101000",
+          "effective_at": "202612101200",
           "matched_areas": [
             "강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)"
           ]
@@ -686,7 +686,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -715,7 +715,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -744,7 +744,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261210-0900",
+      "observation_id": "20261210-1000",
       "forecast_risks": [
         {
           "date": "12/10(목)",
@@ -775,9 +775,17 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-10T09:47:21+09:00",
-  "last_change_at": "2026-12-10T09:47:21+09:00",
+  "last_success_at": "2026-12-10T10:47:22+09:00",
+  "last_change_at": "2026-12-10T10:47:22+09:00",
   "last_changes": [
+    {
+      "site_name": "오리온 진천신공장",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
     {
       "site_name": "청정고원 스포츠센터",
       "type": "기상특보 발효",
@@ -802,19 +810,27 @@
     },
     {
       "site_name": "군포복합개발",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.1mm"
+      ]
     },
     {
-      "site_name": "렉서스 동탄 네트워크",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "site_name": "화천군부대 시설공사",
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+      ]
     },
     {
       "site_name": "화천군부대 시설공사",
@@ -837,21 +853,17 @@
       "reasons": [
         "대설주의보 · 강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)"
       ]
+    },
+    {
+      "site_name": "반얀트리호텔 근생동",
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
     },
     {
       "site_name": "시흥능곡 주변도로",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ]
-    },
-    {
-      "site_name": "뇌죽천 하천재해예방",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
@@ -859,7 +871,7 @@
       "reasons": []
     },
     {
-      "site_name": "산솔면 하수처리장",
+      "site_name": "뇌죽천 하천재해예방",
       "type": "위험 상승",
       "from_level": "정상",
       "to_level": "주의",
@@ -867,11 +879,11 @@
         "호우"
       ],
       "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
       ]
     },
     {
-      "site_name": "단월정수장 시설공사",
+      "site_name": "산솔면 하수처리장",
       "type": "위험 해제",
       "from_level": "주의",
       "to_level": "정상",
@@ -880,11 +892,15 @@
     },
     {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "type": "위험 상승",
+      "from_level": "정상",
+      "to_level": "주의",
+      "categories": [
+        "호우"
+      ],
+      "reasons": [
+        "시스템 선제알림(주의) · 시간당 강우 1.5mm"
+      ]
     },
     {
       "site_name": "동해안 바닷가 자동차길",
@@ -907,14 +923,6 @@
       "reasons": [
         "대설주의보 · 강원도(태백, 화천, 동해산지, 속초산지, 양양산지, 강릉산지, 정선산지, 홍천평지, 양구산지, 인제평지)"
       ]
-    },
-    {
-      "site_name": "영주 가흥정수장",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
     }
   ]
 }
