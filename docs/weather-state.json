@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T16:47:20+09:00",
+  "updated_at": "2026-12-10T17:34:58+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -79,13 +79,7 @@
       "categories": [],
       "reasons": [],
       "observation_id": "20261210-1600",
-      "forecast_risks": [
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -118,6 +112,11 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "눈/비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -143,11 +142,6 @@
       "reasons": [],
       "observation_id": "20261210-1600",
       "forecast_risks": [
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/11(금)",
           "kind": "강수 예상",
@@ -183,6 +177,11 @@
       "forecast_risks": [
         {
           "date": "12/10(목)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/13(일)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         },
@@ -248,7 +247,18 @@
       "categories": [],
       "reasons": [],
       "observation_id": "20261210-1600",
-      "forecast_risks": [],
+      "forecast_risks": [
+        {
+          "date": "12/13(일)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -341,11 +351,6 @@
       "observation_id": "20261210-1600",
       "forecast_risks": [
         {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
@@ -378,6 +383,11 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -403,11 +413,6 @@
       "reasons": [],
       "observation_id": "20261210-1600",
       "forecast_risks": [
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/11(금)",
           "kind": "강수 예상",
@@ -438,6 +443,11 @@
       "observation_id": "20261210-1600",
       "forecast_risks": [
         {
+          "date": "12/13(일)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
           "date": "12/14(월)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
@@ -467,11 +477,6 @@
       "observation_id": "20261210-1600",
       "forecast_risks": [
         {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
@@ -500,11 +505,6 @@
       "reasons": [],
       "observation_id": "20261210-1600",
       "forecast_risks": [
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/11(금)",
           "kind": "강수 예상",
@@ -536,6 +536,11 @@
       "forecast_risks": [
         {
           "date": "12/10(목)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
         }
@@ -572,6 +577,11 @@
           "date": "12/11(금)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -601,6 +611,16 @@
           "date": "12/10(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/13(일)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "12/14(월)",
+          "kind": "강수 예상",
+          "detail": "비 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -625,13 +645,7 @@
       "categories": [],
       "reasons": [],
       "observation_id": "20261210-1600",
-      "forecast_risks": [
-        {
-          "date": "12/10(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -684,60 +698,128 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-10T16:47:20+09:00",
-  "last_change_at": "2026-12-10T16:47:20+09:00",
+  "last_success_at": "2026-12-10T17:34:58+09:00",
+  "last_change_at": "2026-12-10T17:34:58+09:00",
   "last_changes": [
     {
       "site_name": "청정고원 스포츠센터",
-      "type": "위험 해제",
-      "from_level": "주의",
+      "type": "새 예보 위험",
+      "from_level": null,
       "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 눈/비/눈 예보, 강수확률 최고 60%"
+      ]
     },
     {
-      "site_name": "청정고원 스포츠센터",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
+      "site_name": "양산 부산대병원",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "주의",
+      "categories": [
+        "강수 예상"
+      ],
       "reasons": [
-        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+        "12/13(일) 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/13(일) 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "포항~안동2 국도건설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "뇌죽천 하천재해예방",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/13(일) 비 예보, 강수확률 최고 60%"
       ]
     },
     {
       "site_name": "후포 공공하수처리",
-      "type": "위험 해제",
-      "from_level": "주의",
+      "type": "새 예보 위험",
+      "from_level": null,
       "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 비 예보, 강수확률 최고 60%"
+      ]
     },
     {
       "site_name": "동해안 바닷가 자동차길",
-      "type": "기상특보 해제",
-      "from_level": "주의보",
-      "to_level": "해제",
-      "categories": [],
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "강수 예상"
+      ],
       "reasons": [
-        "대설주의보 · 강원도(태백, 동해산지, 삼척산지, 속초산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+        "12/14(월) 비 예보, 강수확률 최고 60%"
       ]
     },
     {
       "site_name": "풍각지구 정비사업",
-      "type": "위험 해제",
-      "from_level": "주의",
+      "type": "새 예보 위험",
+      "from_level": null,
       "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/13(일) 비 예보, 강수확률 최고 60%"
+      ]
     },
     {
-      "site_name": "영주 가흥정수장",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
+      "site_name": "풍각지구 정비사업",
+      "type": "새 예보 위험",
+      "from_level": null,
       "to_level": "정상",
-      "categories": [],
-      "reasons": []
+      "categories": [
+        "강수 예상"
+      ],
+      "reasons": [
+        "12/14(월) 비 예보, 강수확률 최고 60%"
+      ]
     }
   ]
 }
