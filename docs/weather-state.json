@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T06:47:22+09:00",
+  "updated_at": "2026-12-14T07:47:22+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -44,7 +44,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -78,7 +78,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -158,8 +158,8 @@
           "areas": [
             "강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
           ],
-          "announced_at": "202612140600",
-          "effective_at": "202612140700",
+          "announced_at": "202612140730",
+          "effective_at": "202612140900",
           "matched_areas": [
             "강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
           ]
@@ -171,7 +171,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -205,7 +205,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -244,7 +244,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -278,7 +278,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -317,7 +317,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -351,7 +351,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -385,7 +385,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -419,7 +419,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -453,7 +453,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -487,7 +487,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -526,7 +526,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -560,7 +560,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -591,14 +591,10 @@
       "weather_warnings_available": true
     },
     "후포 공공하수처리": {
-      "level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ],
-      "observation_id": "20261214-0600",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -649,11 +645,13 @@
           "areas": [
             "서해5도(백령도.대청도)",
             "경상북도(영덕, 포항, 울진평지, 경주중북부, 경주동부, 경주남부)",
+            "경상남도(거제)",
+            "부산",
             "울산",
             "전남광주통합시(흑산도.홍도)"
           ],
-          "announced_at": "202612140600",
-          "effective_at": "202612140700",
+          "announced_at": "202612140730",
+          "effective_at": "202612140900",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 경주중북부, 경주동부, 경주남부)"
           ]
@@ -665,7 +663,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -711,8 +709,8 @@
           "areas": [
             "강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
           ],
-          "announced_at": "202612140600",
-          "effective_at": "202612140700",
+          "announced_at": "202612140730",
+          "effective_at": "202612140900",
           "matched_areas": [
             "강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
           ]
@@ -724,7 +722,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -758,7 +756,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -792,7 +790,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261214-0600",
+      "observation_id": "20261214-0700",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -823,17 +821,9 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-14T06:47:22+09:00",
-  "last_change_at": "2026-12-14T06:47:22+09:00",
+  "last_success_at": "2026-12-14T07:47:22+09:00",
+  "last_change_at": "2026-12-14T07:47:22+09:00",
   "last_changes": [
-    {
-      "site_name": "청정고원 스포츠센터",
-      "type": "위험 해제",
-      "from_level": "주의",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
     {
       "site_name": "청정고원 스포츠센터",
       "type": "기상특보 발효",
@@ -848,25 +838,21 @@
     },
     {
       "site_name": "청정고원 스포츠센터",
-      "type": "예비특보 변경",
-      "from_level": "예비특보",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
       "to_level": "해제",
       "categories": [],
       "reasons": [
-        "12월 14일 새벽(00시~06시) · 강원도(태백, 동해산지)"
+        "대설주의보 · 강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
       ]
     },
     {
       "site_name": "후포 공공하수처리",
-      "type": "위험 상승",
-      "from_level": "정상",
-      "to_level": "주의",
-      "categories": [
-        "호우"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 시간당 강우 1.0mm"
-      ]
+      "type": "위험 해제",
+      "from_level": "주의",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
     },
     {
       "site_name": "후포 공공하수처리",
@@ -909,7 +895,7 @@
       "to_level": "해제",
       "categories": [],
       "reasons": [
-        "대설주의보 · 강원도(삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
+        "대설주의보 · 강원도(태백, 삼척산지, 속초산지, 양양산지, 평창산지, 강릉산지, 정선산지)"
       ]
     }
   ]
