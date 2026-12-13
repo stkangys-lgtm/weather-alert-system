@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T10:47:25+09:00",
+  "updated_at": "2026-12-13T11:47:31+09:00",
   "successful_sites": 21,
   "total_sites": 21,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -44,7 +44,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -78,7 +78,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -161,7 +161,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -195,7 +195,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -239,7 +239,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -273,7 +273,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -317,7 +317,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -351,7 +351,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -385,7 +385,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -419,7 +419,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -463,7 +463,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -497,7 +497,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -541,7 +541,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -575,7 +575,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -609,7 +609,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -624,7 +624,7 @@
         {
           "date": "12/14(월)",
           "kind": "강풍 유의 예상",
-          "detail": "최대풍속 10.2m/s"
+          "detail": "최대풍속 10.0m/s"
         },
         {
           "date": "12/15(화)",
@@ -661,8 +661,8 @@
             "경상북도(영덕, 포항, 울진평지, 경주동부)",
             "전남광주통합시(흑산도.홍도)"
           ],
-          "announced_at": "202612131000",
-          "effective_at": "202612131200",
+          "announced_at": "202612131100",
+          "effective_at": "202612131300",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 경주동부)"
           ]
@@ -674,7 +674,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -723,7 +723,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/13(일)",
@@ -767,7 +767,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/14(월)",
@@ -806,7 +806,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261213-1000",
+      "observation_id": "20261213-1100",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -837,8 +837,8 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-13T10:47:25+09:00",
-  "last_change_at": "2026-12-13T10:47:25+09:00",
+  "last_success_at": "2026-12-13T11:47:31+09:00",
+  "last_change_at": "2026-12-13T11:47:31+09:00",
   "last_changes": [
     {
       "site_name": "후포 공공하수처리",
@@ -848,6 +848,16 @@
       "categories": [
         "12월 13일 밤(18시~24시)"
       ],
+      "reasons": [
+        "12월 13일 밤(18시~24시) · 경상북도(영덕, 포항, 울진평지, 경주동부)"
+      ]
+    },
+    {
+      "site_name": "후포 공공하수처리",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
         "12월 13일 밤(18시~24시) · 경상북도(영덕, 포항, 울진평지, 경주동부)"
       ]
