@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T05:47:24+09:00",
-  "successful_sites": 14,
+  "updated_at": "2026-12-15T06:47:35+09:00",
+  "successful_sites": 0,
   "total_sites": 21,
-  "collection_status": "partial",
+  "collection_status": "failed",
   "warning_collection_status": "failed",
   "sites": {
     "오리온 진천신공장": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -41,22 +32,13 @@
       "weather_warnings_available": false
     },
     "오리온 진천 기숙사": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -75,22 +57,13 @@
       "weather_warnings_available": false
     },
     "연희·연남동 공공주택": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -109,37 +82,13 @@
       "weather_warnings_available": false
     },
     "청정고원 스포츠센터": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/15(화)",
-          "kind": "강수 예상",
-          "detail": "눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비/눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비/눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/20(일)",
-          "kind": "강수 예상",
-          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/21(월)",
-          "kind": "강수 예상",
-          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -158,22 +107,13 @@
       "weather_warnings_available": false
     },
     "LX 논현 업무시설": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -192,32 +132,13 @@
       "weather_warnings_available": false
     },
     "양산 부산대병원": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/19(토)",
-          "kind": "강수 예상",
-          "detail": "흐리고 한때 비/눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/20(일)",
-          "kind": "강수 예상",
-          "detail": "흐리고 비/눈 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -236,22 +157,13 @@
       "weather_warnings_available": false
     },
     "군포복합개발": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -270,27 +182,13 @@
       "weather_warnings_available": false
     },
     "오리온수협 목포 김공장": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/15(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -309,22 +207,13 @@
       "weather_warnings_available": false
     },
     "렉서스 동탄 네트워크": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -343,22 +232,13 @@
       "weather_warnings_available": false
     },
     "화천군부대 시설공사": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비/눈 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -377,22 +257,13 @@
       "weather_warnings_available": false
     },
     "반얀트리호텔 근생동": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -411,22 +282,13 @@
       "weather_warnings_available": false
     },
     "포항~안동2 국도건설공사": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -526,18 +388,7 @@
         "기상 데이터 수신 실패"
       ],
       "observation_id": "-",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -562,23 +413,7 @@
         "기상 데이터 수신 실패"
       ],
       "observation_id": "-",
-      "forecast_risks": [
-        {
-          "date": "12/15(화)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -603,18 +438,7 @@
         "기상 데이터 수신 실패"
       ],
       "observation_id": "-",
-      "forecast_risks": [
-        {
-          "date": "12/20(일)",
-          "kind": "강수 예상",
-          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/21(월)",
-          "kind": "강수 예상",
-          "detail": "흐리고 눈 예보, 강수확률 최고 60%"
-        }
-      ],
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -658,22 +482,13 @@
       "weather_warnings_available": false
     },
     "영주 가흥정수장": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -692,22 +507,13 @@
       "weather_warnings_available": false
     },
     "송산그린시티 용수공급시설": {
-      "level": "정상",
+      "level": "데이터없음",
       "categories": [],
-      "reasons": [],
-      "observation_id": "20261215-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
+      "reasons": [
+        "기상 데이터 수신 실패"
       ],
+      "observation_id": "-",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -727,82 +533,120 @@
     }
   },
   "last_success_at": "2026-12-15T05:47:24+09:00",
-  "last_change_at": "2026-12-15T05:47:24+09:00",
+  "last_change_at": "2026-12-15T06:47:35+09:00",
   "last_changes": [
     {
+      "site_name": "오리온 진천신공장",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "오리온 진천 기숙사",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "연희·연남동 공공주택",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "청정고원 스포츠센터",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "LX 논현 업무시설",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "양산 부산대병원",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ]
+    },
+    {
       "site_name": "오리온수협 목포 김공장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/15(화) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "단월정수장 시설공사",
-      "type": "새 예보 위험",
-      "from_level": null,
+      "type": "수집 장애",
+      "from_level": "정상",
       "to_level": "데이터없음",
-      "categories": [
-        "강수 예상"
-      ],
+      "categories": [],
       "reasons": [
-        "12/16(수) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     },
     {
-      "site_name": "단월정수장 시설공사",
-      "type": "새 예보 위험",
-      "from_level": null,
+      "site_name": "렉서스 동탄 네트워크",
+      "type": "수집 장애",
+      "from_level": "정상",
       "to_level": "데이터없음",
-      "categories": [
-        "강수 예상"
-      ],
+      "categories": [],
       "reasons": [
-        "12/17(목) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     },
     {
-      "site_name": "후포 공공하수처리",
-      "type": "새 예보 위험",
-      "from_level": null,
+      "site_name": "화천군부대 시설공사",
+      "type": "수집 장애",
+      "from_level": "정상",
       "to_level": "데이터없음",
-      "categories": [
-        "강수 예상"
-      ],
+      "categories": [],
       "reasons": [
-        "12/15(화) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     },
     {
-      "site_name": "후포 공공하수처리",
-      "type": "새 예보 위험",
-      "from_level": null,
+      "site_name": "반얀트리호텔 근생동",
+      "type": "수집 장애",
+      "from_level": "정상",
       "to_level": "데이터없음",
-      "categories": [
-        "강수 예상"
-      ],
+      "categories": [],
       "reasons": [
-        "12/16(수) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     },
     {
-      "site_name": "후포 공공하수처리",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "데이터없음",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "12/17(목) 비 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "풍각지구 정비사업",
+      "site_name": "포항~안동2 국도건설공사",
       "type": "수집 장애",
       "from_level": "정상",
       "to_level": "데이터없음",
@@ -813,34 +657,22 @@
     },
     {
       "site_name": "영주 가흥정수장",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
       "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "영주 가흥정수장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
       "reasons": [
-        "12/16(수) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     },
     {
-      "site_name": "영주 가흥정수장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
+      "site_name": "송산그린시티 용수공급시설",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
       "reasons": [
-        "12/17(목) 비 예보, 강수확률 최고 60%"
+        "기상 데이터 수신 실패"
       ]
     }
   ]
