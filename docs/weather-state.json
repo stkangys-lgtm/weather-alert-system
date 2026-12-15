@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T05:47:20+09:00",
-  "successful_sites": 15,
+  "updated_at": "2026-12-16T06:47:18+09:00",
+  "successful_sites": 17,
   "total_sites": 21,
   "collection_status": "partial",
   "warning_collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -44,7 +44,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -78,7 +78,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -148,8 +148,8 @@
           "areas": [
             "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
           ],
-          "announced_at": "202612160420",
-          "effective_at": "202612160420",
+          "announced_at": "202612160600",
+          "effective_at": "202612160700",
           "matched_areas": [
             "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
           ]
@@ -161,7 +161,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -195,7 +195,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -206,11 +206,6 @@
           "date": "12/17(목)",
           "kind": "강수 예상",
           "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/20(일)",
-          "kind": "강수 예상",
-          "detail": "흐리고 비/눈 예보, 강수확률 최고 60%"
         }
       ],
       "legal_signals": [
@@ -234,7 +229,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -268,7 +263,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -302,7 +297,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -336,19 +331,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비/눈 예보, 강수확률 최고 60%"
-        }
-      ],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -370,19 +354,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -404,19 +377,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -435,24 +397,11 @@
       "weather_warnings_available": true
     },
     "시흥능곡 주변도로": {
-      "level": "데이터없음",
+      "level": "정상",
       "categories": [],
-      "reasons": [
-        "기상 데이터 수신 실패"
-      ],
-      "observation_id": "-",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        }
-      ],
+      "reasons": [],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -496,24 +445,11 @@
       "weather_warnings_available": true
     },
     "산솔면 하수처리장": {
-      "level": "데이터없음",
+      "level": "정상",
       "categories": [],
-      "reasons": [
-        "기상 데이터 수신 실패"
-      ],
-      "observation_id": "-",
-      "forecast_risks": [
-        {
-          "date": "12/16(수)",
-          "kind": "강수 예상",
-          "detail": "비 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "12/17(목)",
-          "kind": "강수 예상",
-          "detail": "비/비/눈 예보, 강수확률 최고 60%"
-        }
-      ],
+      "reasons": [],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -563,69 +499,6 @@
         "기상 데이터 수신 실패"
       ],
       "observation_id": "-",
-      "forecast_risks": [],
-      "legal_signals": [
-        {
-          "status": "데이터 부족",
-          "work_type": "site_profile",
-          "title": "현장 작업 프로필 미등록",
-          "article": "판정 전제정보",
-          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
-          "actions": [
-            "현장별 보유 설비와 작업 종류를 등록",
-            "매일 진행 작업을 확인"
-          ],
-          "source": "산업안전보건기준에 관한 규칙"
-        }
-      ],
-      "weather_warnings": [],
-      "weather_warnings_available": true
-    },
-    "동해안 바닷가 자동차길": {
-      "level": "데이터없음",
-      "categories": [],
-      "reasons": [
-        "기상 데이터 수신 실패"
-      ],
-      "observation_id": "-",
-      "forecast_risks": [],
-      "legal_signals": [
-        {
-          "status": "데이터 부족",
-          "work_type": "site_profile",
-          "title": "현장 작업 프로필 미등록",
-          "article": "판정 전제정보",
-          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
-          "actions": [
-            "현장별 보유 설비와 작업 종류를 등록",
-            "매일 진행 작업을 확인"
-          ],
-          "source": "산업안전보건기준에 관한 규칙"
-        }
-      ],
-      "weather_warnings": [
-        {
-          "kind": "예비특보",
-          "title": "12월 16일 밤(18시~24시)",
-          "phenomenon": "12월 16일 밤(18시~24시)",
-          "level": "예비특보",
-          "areas": [
-            "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
-          ],
-          "announced_at": "202612160420",
-          "effective_at": "202612160420",
-          "matched_areas": [
-            "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
-          ]
-        }
-      ],
-      "weather_warnings_available": true
-    },
-    "풍각지구 정비사업": {
-      "level": "정상",
-      "categories": [],
-      "reasons": [],
-      "observation_id": "20261216-0500",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -655,11 +528,74 @@
       "weather_warnings": [],
       "weather_warnings_available": true
     },
+    "동해안 바닷가 자동차길": {
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20261216-0600",
+      "forecast_risks": [],
+      "legal_signals": [
+        {
+          "status": "데이터 부족",
+          "work_type": "site_profile",
+          "title": "현장 작업 프로필 미등록",
+          "article": "판정 전제정보",
+          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
+          "actions": [
+            "현장별 보유 설비와 작업 종류를 등록",
+            "매일 진행 작업을 확인"
+          ],
+          "source": "산업안전보건기준에 관한 규칙"
+        }
+      ],
+      "weather_warnings": [
+        {
+          "kind": "예비특보",
+          "title": "12월 16일 밤(18시~24시)",
+          "phenomenon": "12월 16일 밤(18시~24시)",
+          "level": "예비특보",
+          "areas": [
+            "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+          ],
+          "announced_at": "202612160600",
+          "effective_at": "202612160700",
+          "matched_areas": [
+            "강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+          ]
+        }
+      ],
+      "weather_warnings_available": true
+    },
+    "풍각지구 정비사업": {
+      "level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
+      ],
+      "observation_id": "-",
+      "forecast_risks": [],
+      "legal_signals": [
+        {
+          "status": "데이터 부족",
+          "work_type": "site_profile",
+          "title": "현장 작업 프로필 미등록",
+          "article": "판정 전제정보",
+          "reason": "타워크레인·철골·비계·굴착·옥외작업 여부가 등록되지 않았습니다.",
+          "actions": [
+            "현장별 보유 설비와 작업 종류를 등록",
+            "매일 진행 작업을 확인"
+          ],
+          "source": "산업안전보건기준에 관한 규칙"
+        }
+      ],
+      "weather_warnings": [],
+      "weather_warnings_available": true
+    },
     "영주 가흥정수장": {
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -693,7 +629,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261216-0500",
+      "observation_id": "20261216-0600",
       "forecast_risks": [
         {
           "date": "12/16(수)",
@@ -724,31 +660,49 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-16T05:47:20+09:00",
-  "last_change_at": "2026-12-16T05:47:20+09:00",
+  "last_success_at": "2026-12-16T06:47:18+09:00",
+  "last_change_at": "2026-12-16T06:47:18+09:00",
   "last_changes": [
     {
-      "site_name": "양산 부산대병원",
-      "type": "새 예보 위험",
+      "site_name": "청정고원 스포츠센터",
+      "type": "예비특보 발표",
       "from_level": null,
-      "to_level": "정상",
+      "to_level": "예비특보",
       "categories": [
-        "강수 예상"
+        "12월 16일 밤(18시~24시)"
       ],
       "reasons": [
-        "12/20(일) 흐리고 비/눈 예보, 강수확률 최고 60%"
+        "12월 16일 밤(18시~24시) · 강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
       ]
     },
     {
-      "site_name": "오리온수협 목포 김공장",
-      "type": "위험 해제",
-      "from_level": "주의",
+      "site_name": "청정고원 스포츠센터",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "12월 16일 밤(18시~24시) · 강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+      ]
+    },
+    {
+      "site_name": "시흥능곡 주변도로",
+      "type": "수집 정상화",
+      "from_level": "데이터없음",
       "to_level": "정상",
       "categories": [],
       "reasons": []
     },
     {
       "site_name": "산솔면 하수처리장",
+      "type": "수집 정상화",
+      "from_level": "데이터없음",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "후포 공공하수처리",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "데이터없음",
@@ -760,7 +714,7 @@
       ]
     },
     {
-      "site_name": "산솔면 하수처리장",
+      "site_name": "후포 공공하수처리",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "데이터없음",
@@ -768,7 +722,47 @@
         "강수 예상"
       ],
       "reasons": [
-        "12/17(목) 비/비/눈 예보, 강수확률 최고 60%"
+        "12/17(목) 비 예보, 강수확률 최고 60%"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "수집 정상화",
+      "from_level": "데이터없음",
+      "to_level": "정상",
+      "categories": [],
+      "reasons": []
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "예비특보 발표",
+      "from_level": null,
+      "to_level": "예비특보",
+      "categories": [
+        "12월 16일 밤(18시~24시)"
+      ],
+      "reasons": [
+        "12월 16일 밤(18시~24시) · 강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "12월 16일 밤(18시~24시) · 강원도(태백, 삼척산지, 고성산지, 양양산지, 평창산지, 강릉산지, 정선산지, 홍천산지, 양구산지, 인제산지)"
+      ]
+    },
+    {
+      "site_name": "풍각지구 정비사업",
+      "type": "수집 장애",
+      "from_level": "정상",
+      "to_level": "데이터없음",
+      "categories": [],
+      "reasons": [
+        "기상 데이터 수신 실패"
       ]
     }
   ]
