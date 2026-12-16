@@ -9,9 +9,10 @@ a { color: inherit; }
 .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
 .ic { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round;
   stroke-linejoin: round; flex: none; }
-.glass { background: var(--glass); backdrop-filter: blur(22px) saturate(1.5); -webkit-backdrop-filter: blur(22px) saturate(1.5);
-  border: 1px solid var(--glass-line); box-shadow: var(--shadow); }
-.map-moving .glass { background: var(--glass-solid); backdrop-filter: none; -webkit-backdrop-filter: none; }
+/* 유리 패널: 배경 흐림(backdrop-filter)을 쓰지 않고 거의 불투명한 배경만 쓴다. 흐림은 지도가 바뀔 때마다
+   패널 뒤를 다시 계산해 그래픽 성능이 낮은 업무용 PC에서 현장 선택·지도 이동이 초당 10프레임 아래로
+   떨어졌다(2026-12-16 측정: 흐림을 끄면 현장 선택 10 → 20프레임). */
+.glass { background: var(--glass-solid); border: 1px solid var(--glass-line); box-shadow: var(--shadow); }
 .mute { color: var(--muted-ink); }
 
 /* 칩: 빨강·주황은 특보·법정에만, 항상 아이콘과 함께 */
@@ -54,7 +55,7 @@ a { color: inherit; }
   box-shadow: 0 1px 3px rgba(16, 24, 32, .15); transition: transform .4s var(--spring), width .4s var(--spring); }
 
 /* 모달·알림 */
-.scrim { position: fixed; inset: 0; background: rgba(15, 25, 40, .28); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+.scrim { position: fixed; inset: 0; background: rgba(15, 25, 40, .34);
   opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 9; }
 .scrim.open { opacity: 1; pointer-events: auto; }
 .modal { position: fixed; left: 50%; top: 50%; width: min(560px, calc(100vw - 32px)); max-height: 84vh;
