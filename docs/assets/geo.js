@@ -23,11 +23,6 @@
 
   function maplibreAdapter(map) {
     let radarUrl = null;
-    // 지도가 움직이는 동안에는 유리 패널의 배경 흐림을 끈다. 흐림은 아래 지도가 바뀔 때마다 다시 계산되어
-    // 끌기·확대 중 프레임이 크게 떨어진다(2026-12-16 측정). 멈추면 원래대로 돌린다.
-    const root = document.documentElement;
-    map.on("movestart", () => root.classList.add("map-moving"));
-    map.on("moveend", () => root.classList.remove("map-moving"));
     return {
       kind: "maplibre",
       canZoom: true,
@@ -151,7 +146,9 @@
         // view가 있으면(현장 화면) 그 위치에서, 없으면(본사) 전국이 보이게 시작한다.
         const start = view ? { center: view.center, zoom: view.zoom } : { bounds: WX.KOREA, fitBoundsOptions: { padding: padding() } };
         map = new maplibregl.Map(Object.assign({ container, style: STYLE, attributionControl: attribution ? false : { compact: true },
-          dragRotate: false, pitchWithRotate: false, touchPitch: false }, start));
+          dragRotate: false, pitchWithRotate: false, touchPitch: false,
+          // 고해상도 화면(배율 2배 이상)에서 지도 픽셀이 4배가 되어 끊겼다 → 1.5배까지만 그린다.
+          pixelRatio: Math.min(window.devicePixelRatio || 1, 1.5) }, start));
         if (attribution) map.addControl(new maplibregl.AttributionControl({ compact: true }), attribution);
         map.touchZoomRotate.disableRotation();
       } catch (error) {
