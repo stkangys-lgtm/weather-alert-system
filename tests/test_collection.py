@@ -180,6 +180,10 @@ class CircuitBreakerTests(unittest.TestCase):
         self.assertEqual("20", by_name["good"]["current"]["T1H"])
 
 
+import src.collection as _collection
+_collection.OUTAGE_WAIT_SEC = 0  # 시험에서는 전면 장애 대기 없이
+
+
 class RecoveryPassTests(unittest.TestCase):
     """연결이 가끔 끊길 때 회로 차단으로 포기한 격자를 하나씩 다시 받는다(2026-12-17)."""
 
@@ -204,7 +208,7 @@ class RecoveryPassTests(unittest.TestCase):
         self.assertTrue(all(r["current"] is not None for r in results))
         self.assertFalse(breaker.is_tripped())  # 뒤따르는 중기·특보 호출은 정상 재시도
 
-    def test_full_outage_is_not_retried(self):
+    def test_full_outage_probes_only_one_grid(self):
         calls = []
 
         def down(api_key, nx, ny, **kwargs):
@@ -214,7 +218,29 @@ class RecoveryPassTests(unittest.TestCase):
         sites = [make_site(f"S{nx}", nx, 100) for nx in (50, 51)]
         collect_site_data(sites, api_key="TEST", breaker=CircuitBreaker(),
                           current_fetcher=down, forecast_fetcher=down)
-        self.assertEqual(4, len(calls))  # 격자 2곳 × (실황+예보) 한 번씩만
+        self.assertEqual(6, len(calls))  # 격자 2곳 × (실황+예보) + 살아났는지 한 곳만 확인
+
+    def test_full_outage_recovers_after_wait(self):
+        state = {"down": True}
+
+        def current(api_key, nx, ny, **kwargs):
+            if state["down"]:
+                raise requests.exceptions.ConnectTimeout("down")
+            return {"T1H": "1"}
+
+        def forecast(api_key, nx, ny, **kwargs):
+            if state["down"]:
+                raise requests.exceptions.ConnectTimeout("down")
+            return [{"category": "TMP"}]
+
+        def wake(_):
+            state["down"] = False
+
+        sites = [make_site(f"S{nx}", nx, 100) for nx in (50, 51, 52)]
+        with patch("src.collection.time.sleep", side_effect=wake):
+            results = collect_site_data(sites, api_key="TEST", breaker=CircuitBreaker(),
+                                        current_fetcher=current, forecast_fetcher=forecast)
+        self.assertTrue(all(r["current"] is not None for r in results))
 
 
 class TimeBudgetTests(unittest.TestCase):

@@ -25,6 +25,7 @@ from src.mid_regions import resolve_region_codes
 MAX_WORKERS = 6
 CIRCUIT_BREAKER_THRESHOLD = 3
 RECOVERY_PAUSE_SEC = 1  # 다시 받기 때 요청 사이 쉬는 시간(초)
+OUTAGE_WAIT_SEC = 20    # 모든 격자가 실패했을 때 한 번 더 시도하기 전 기다리는 시간(초). None이면 안 기다림
 CONNECTION_ERRORS = (requests.exceptions.ConnectionError, requests.exceptions.Timeout)
 
 
@@ -159,6 +160,18 @@ def collect_site_data(
 
     retry_grids = [g for g in grids if failed(grid_results.get(g, (None, [])))]
     any_success = any(not failed(r) for r in grid_results.values())
+    if retry_grids and not any_success and OUTAGE_WAIT_SEC is not None:
+        # 모두 실패: 연결이 몇십 초씩 통째로 끊기는 일도 있어(2026-12-17 실행) 잠시 기다렸다가
+        # 한 격자만 다시 시도해 보고, 살아났으면 나머지도 다시 받는다. 정말 장애면 여기서 끝.
+        print(f"[다시 받기] 모든 격자 실패 → {OUTAGE_WAIT_SEC}초 뒤 한 곳만 다시 시도합니다.")
+        time.sleep(OUTAGE_WAIT_SEC)
+        probe = retry_grids[0]
+        _, current, forecast = fetch_grid(probe, retries_override=1)
+        if current is not None and forecast:
+            grid_results[probe] = (current, forecast)
+            retry_grids = retry_grids[1:]
+            any_success = True
+            breaker.reset()
     if retry_grids and any_success:
         print(f"[다시 받기] 실패한 격자 {len(retry_grids)}곳을 하나씩 다시 요청합니다.")
         for grid in retry_grids:
