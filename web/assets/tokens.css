@@ -4,6 +4,7 @@
   --page: #eef2f5;
   --surface: #fdfdfd;
   --glass: rgba(252, 253, 254, .80);
+  --glass-solid: rgba(252, 253, 254, .95); /* 지도가 움직이는 동안 흐림 대신 쓰는 배경 */
   --glass-line: rgba(255, 255, 255, .65);
   --ink: #101820;        /* 현대 Black 근사 */
   --ink2: #4d5560;

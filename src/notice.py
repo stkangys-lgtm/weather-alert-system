@@ -258,8 +258,7 @@ def _warning_section(sites, warnings_ok, single):
 
 def _weather_section(sites, single, ref_date=None):
     """② 주요 현장권 기상현황: 특보가 없는데 비·눈이 관측된 현장."""
-    wet = [s for s in sites if _has_data(s) and _precip(s["now"])
-           and not any(_official(w) for w in s["warnings"])]
+    wet = [s for s in sites if _has_data(s) and _precip(s["now"]) and not s["warnings"]]  # ①에 나온 현장 제외
     lines = []
     for label, group in ([(_label(wet, True), wet)] if single and wet else region_groups(wet)):
         snowy = [s for s in group if _precip(s["now"]) == "snow"]

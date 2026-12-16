@@ -11,6 +11,7 @@ a { color: inherit; }
   stroke-linejoin: round; flex: none; }
 .glass { background: var(--glass); backdrop-filter: blur(22px) saturate(1.5); -webkit-backdrop-filter: blur(22px) saturate(1.5);
   border: 1px solid var(--glass-line); box-shadow: var(--shadow); }
+.map-moving .glass { background: var(--glass-solid); backdrop-filter: none; -webkit-backdrop-filter: none; }
 .mute { color: var(--muted-ink); }
 
 /* 칩: 빨강·주황은 특보·법정에만, 항상 아이콘과 함께 */
@@ -110,8 +111,11 @@ a { color: inherit; }
 .hero.dim { filter: saturate(.35); }
 .hero::after { content: ""; position: absolute; inset: -40px; pointer-events: none; opacity: 0; transition: opacity .6s;
   background-image: repeating-linear-gradient(104deg, rgba(255, 255, 255, 0) 0 10px, rgba(255, 255, 255, .22) 10px 11px, rgba(255, 255, 255, 0) 11px 22px);
-  animation: rain .55s linear infinite; -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%); mask-image: linear-gradient(180deg, #000, transparent 85%); }
-.hero.rain::after { opacity: 1; }
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%); mask-image: linear-gradient(180deg, #000, transparent 85%); }
+/* 빗줄기는 창이 열릴 때 2초 남짓만 움직이고 멈춘다: 끝없이 움직이면 유리 패널 흐림을 매 프레임 다시 계산해
+   화면 전체가 초당 10프레임 아래로 떨어졌다(2026-12-16 측정, 멈추면 58프레임). */
+.hero.rain::after { opacity: 1; animation: rain .55s linear 4; }
+.detail:not(.open) .hero::after { animation: none; }
 .hero.heavy::after { background-image: repeating-linear-gradient(104deg, rgba(255, 255, 255, 0) 0 6px, rgba(255, 255, 255, .3) 6px 7.2px, rgba(255, 255, 255, 0) 7.2px 13px); animation-duration: .4s; }
 .hero.clear::before { content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px; border-radius: 50%;
   background: radial-gradient(circle, rgba(255, 255, 255, .45), rgba(255, 255, 255, 0) 70%); pointer-events: none; }
