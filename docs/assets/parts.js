@@ -14,6 +14,22 @@
     const sky = h === 0 ? (WX.valueAt(site, times, 1) || {}).sky : v && v.sky;
     return sky === "맑음" ? "clear" : "cloudy";
   };
+  // 목록·표에 붙이는 날씨 그림: 비·눈이 오면 그것, 아니면 하늘 상태(맑음·구름많음·흐림).
+  // 관측(h=0)에는 하늘 상태가 없어 다음 시각 예보의 하늘을 쓴다(현장 화면 큰 카드와 같은 규칙).
+  P.skyLook = (site, times, h) => {
+    const v = WX.valueAt(site, times, h);
+    if (!v) return null;
+    const kind = P.heroSky(site, times, h);
+    if (kind === "heavy" || kind === "rain") return { icon: "i-rain", word: "비", cls: "rain" };
+    if (kind === "snow") return { icon: "i-snow", word: "눈", cls: "snow" };
+    const sky = h === 0 ? (WX.valueAt(site, times, 1) || {}).sky : v.sky;
+    if (!sky) return null;
+    const icon = WX.skyIcon(sky);
+    return { icon, word: sky, cls: icon === "i-sun" ? "sun" : icon === "i-csun" ? "csun" : "cloud" };
+  };
+  P.skyBadge = look => look
+    ? `<span class="sky ${look.cls}" title="${esc(look.word)}">${WX.icon(look.icon)}<span class="sw">${esc(look.word)}</span></span>`
+    : '<span class="sky none"></span>';
   P.heroClass = sky => ({ heavy: "rain heavy", rain: "rain", snow: "cloudy", clear: "clear", cloudy: "cloudy" })[sky] || "cloudy";
 
   P.chips = (site, warningsOk) => {
