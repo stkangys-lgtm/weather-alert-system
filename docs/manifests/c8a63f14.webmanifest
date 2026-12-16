@@ -1,8 +1,8 @@
 {
- "name": "현대아산 기상안전 · 청정고원",
- "short_name": "청정고원",
- "description": "청정고원 스포츠센터 현장 기상 정보",
- "start_url": "../site.html?id=3aab7cf7",
+ "name": "현대아산 기상안전 · 세운6-3-3",
+ "short_name": "세운6-3-3",
+ "description": "세운6-3-3구역 공공임대산업시설 현장 기상 정보",
+ "start_url": "../site.html?id=c8a63f14",
  "scope": "../",
  "display": "standalone",
  "background_color": "#eef2f5",
