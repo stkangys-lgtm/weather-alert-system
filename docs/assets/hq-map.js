@@ -12,6 +12,15 @@
     return { left: 420, right: document.body.classList.contains("hasdetail") ? 430 : 70, top: 90, bottom: 110 };
   };
   const located = () => state.sites.filter(s => typeof s.lat === "number" && typeof s.lon === "number");
+  // 처음 화면·전국 보기: 바다까지 넣은 전국 상자 대신 현장들이 있는 범위만 맞춘다(작은 화면에서 지도가 너무 멀어 보였음).
+  const HOME_MARGIN = 0.15;
+  function homeBounds() {
+    const pts = located();
+    if (pts.length < 2) return WX.KOREA;
+    const lons = pts.map(s => s.lon), lats = pts.map(s => s.lat);
+    return [[Math.min(...lons) - HOME_MARGIN, Math.min(...lats) - HOME_MARGIN],
+            [Math.max(...lons) + HOME_MARGIN, Math.max(...lats) + HOME_MARGIN]];
+  }
   const rainOf = site => { const v = HQ.value(site); return v && v.rain != null ? v.rain : 0; };
   // 묶음 대표: 특보·법정 → 비 많은 순 → 이름.
   const priority = (a, b) => (a.pinned !== b.pinned ? (a.pinned ? -1 : 1) : rainOf(b) - rainOf(a) || a.short.localeCompare(b.short, "ko"));
@@ -47,7 +56,7 @@
     $("#zIn").hidden = $("#zOut").hidden = !adapter.canZoom;
     render();
     if (!quiet) {
-      adapter.fitBounds(WX.KOREA, { padding: HQ.padding() });
+      adapter.fitBounds(homeBounds(), { padding: HQ.padding() });
       popIn();
     }
     if (state.sel) focus(state.sel, false);
@@ -209,7 +218,7 @@
     init() {
       $("#zIn").addEventListener("click", () => adapter && adapter.zoomIn());
       $("#zOut").addEventListener("click", () => adapter && adapter.zoomOut());
-      $("#zHome").addEventListener("click", () => adapter && adapter.fitBounds(WX.KOREA, { padding: HQ.padding() }));
+      $("#zHome").addEventListener("click", () => adapter && adapter.fitBounds(homeBounds(), { padding: HQ.padding() }));
       $("#layerBtn").addEventListener("click", () => { WX.radarPref.set(!WX.radarPref.get()); syncRadar(); });
       // 수집이 멈춰 새 자료가 없어도 관측 90분이 지나면 비구름을 내린다.
       setInterval(syncRadar, 60 * 1000);
