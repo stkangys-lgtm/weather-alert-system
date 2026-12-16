@@ -123,7 +123,7 @@
       row.dataset.id = site.id;
       row.innerHTML = '<span class="big"><span class="v num"></span><span class="u"></span></span>'
         + `<span class="mid"><span class="nm" title="${esc(site.name)}">${esc(site.short)}</span><span class="st"></span>`
-        + `<span class="strip" aria-hidden="true">${"<i></i>".repeat(12)}</span></span>${WX.icon("i-chev", "ic chev")}`;
+        + `<span class="strip" aria-hidden="true">${"<i></i>".repeat(12)}</span></span><span class="skyc"></span>${WX.icon("i-chev", "ic chev")}`;
       row.addEventListener("click", () => HQ.select(site, true));
       list.appendChild(row);
       site._row = row;
@@ -141,10 +141,12 @@
       big.classList.toggle("long", String(text).length > 4);
       row.querySelector(".u").textContent = UNIT[sort];
       row.querySelector(".st").innerHTML = statusLine(site, h);
+      const look = WX.parts.skyLook(site, state.times, h), skyc = row.querySelector(".skyc"), key = look ? look.icon + look.word : "";
+      if (skyc.dataset.k !== key) { skyc.dataset.k = key; skyc.innerHTML = WX.parts.skyBadge(look); }
       row.classList.toggle("dim", m == null || (sort === "rain" && m < WX.RAIN_BINS[0]) || (sort === "wind" && m < 1));
       row.classList.toggle("stale", h === 0 && site.state !== "ok");
       row.classList.toggle("sel", state.sel === site);
-      row.setAttribute("aria-label", `${site.name}. ${text} ${UNIT[sort]}. ${row.querySelector(".st").textContent}`);
+      row.setAttribute("aria-label", `${site.name}. ${look ? `${look.word}. ` : ""}${text} ${UNIT[sort]}. ${row.querySelector(".st").textContent}`);
       row.querySelectorAll(".strip i").forEach((cell, k) => {
         const f = HQ.value(site, h + k);
         cell.style.background = !f ? WX.CELL : sort === "wind" ? WX.windColor(f.wind)

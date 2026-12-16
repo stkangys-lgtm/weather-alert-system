@@ -63,6 +63,7 @@
         : site.state === "stale" ? `<span class="mute">${WX.kst(site.as_of).hm} 관측 · 이번 수집 실패</span>` : '<span class="mute">자료 없음</span>';
       return `<tr data-id="${esc(site.id)}" tabindex="0"><th scope="row"><b>${esc(site.short)}</b><small>${esc(site.name)}</small></th>`
         + `<td class="reg">${esc(site.region || "-")}</td><td class="obs">${obs}</td>`
+        + `<td class="wx" data-l="날씨">${WX.parts.skyBadge(WX.parts.skyLook(site, state.times, 0))}</td>`
         // data-l: 휴대폰 폭에서는 표를 현장별 카드로 바꿔(좌우 스크롤 없음) 칸 제목을 값 위에 붙인다.
         + `<td class="num" data-l="기온">${v.temp == null ? "-" : `${fmt(v.temp, 1)}°`}</td>`
         + `<td class="num" data-l="비 mm/h">${esc(v.rainText == null ? "-" : v.rainText)}</td>`

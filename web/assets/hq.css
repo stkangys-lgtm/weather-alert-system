@@ -30,7 +30,7 @@ html, body { height: 100%; overflow: hidden; }
 .lhead { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px 8px; }
 .lhead b { font-size: 13px; color: var(--ink2); }
 .list { flex: 1; overflow: auto; padding: 0 10px 12px; scrollbar-width: thin; overscroll-behavior: contain; }
-.row { width: 100%; text-align: left; display: grid; grid-template-columns: 70px 1fr 14px; gap: 10px; align-items: center; padding: 10px;
+.row { width: 100%; text-align: left; display: grid; grid-template-columns: 70px 1fr 30px 14px; gap: 10px; align-items: center; padding: 10px;
   border-radius: 14px; position: relative; transition: background .2s, opacity .45s var(--ease), transform .45s var(--ease); }
 .row > span { display: block; min-width: 0; }
 .row:hover { background: rgba(16, 24, 32, .04); }
@@ -47,6 +47,19 @@ html, body { height: 100%; overflow: hidden; }
 .row .strip { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; margin-top: 7px; }
 .row .strip i { height: 5px; border-radius: 2px; background: var(--cell); transition: background .4s; }
 .row .chev { color: var(--muted); }
+/* 날씨 그림(맑음·구름많음·흐림·비·눈). 색은 자연색을 낮은 채도로 — 빨강·주황은 특보·법정 조치 전용이라 쓰지 않는다. */
+.sky { display: inline-flex; align-items: center; gap: 5px; }
+.sky .ic { width: 26px; height: 26px; stroke-width: 1.9; flex: none; }
+.sky .sw { display: none; font-size: 12px; font-weight: 700; color: var(--ink2); white-space: nowrap; }
+.sky.sun .ic { color: #d9a21b; fill: rgba(240, 196, 64, .28); }
+.sky.csun .ic { color: #8796aa; fill: rgba(135, 150, 170, .12); }
+.sky.cloud .ic { color: #7d8794; fill: rgba(125, 135, 148, .2); }
+.sky.rain .ic { color: #3f73b8; }
+.sky.snow .ic { color: #6f9cc9; }
+.row .skyc { display: flex; justify-content: center; }
+.row.stale .sky { opacity: .55; }
+td.wx .sky .ic { width: 22px; height: 22px; }
+td.wx .sky .sw { display: inline; }
 .row.dim .v { color: var(--muted); }
 .row.stale .v, .row.stale .nm { color: var(--muted-ink); }
 .row.pre { opacity: 0; transform: translateX(-10px); }
@@ -194,7 +207,8 @@ body[data-view="list"] .legend, body[data-view="list"] .mapctl { visibility: hid
   .tableview thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .tableview tbody tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 8px; padding: 12px 8px; border-bottom: 1px solid var(--line); }
   .tableview tbody th, .tableview tbody td { display: block; padding: 0; border: 0; }
-  .tableview tbody th { grid-column: 1 / -1; }
+  .tableview tbody th { grid-column: 1 / 4; grid-row: 1; }
+  .tableview td.wx { grid-column: 4; grid-row: 1; justify-self: end; align-self: start; }  /* 날씨 그림은 현장 이름 오른쪽 */
   .tableview tbody th b { font-size: 15px; }
   .tableview td.reg, .tableview td.obs { grid-column: span 2; margin-top: 4px; font-size: 12px; color: var(--muted-ink); }
   .tableview td.obs { text-align: right; }
