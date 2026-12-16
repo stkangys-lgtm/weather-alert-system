@@ -12,6 +12,7 @@
 """
 
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -23,6 +24,7 @@ from src.mid_regions import resolve_region_codes
 
 MAX_WORKERS = 6
 CIRCUIT_BREAKER_THRESHOLD = 3
+RECOVERY_PAUSE_SEC = 1  # 다시 받기 때 요청 사이 쉬는 시간(초)
 CONNECTION_ERRORS = (requests.exceptions.ConnectionError, requests.exceptions.Timeout)
 
 
@@ -48,6 +50,12 @@ class CircuitBreaker:
             self._failures += 1
             if self._failures >= self.threshold:
                 self._tripped = True
+
+    def reset(self):
+        """다시 받기로 연결이 살아난 것을 확인했을 때 뒤따르는 중기·특보 호출이 정상 재시도하도록 되돌린다."""
+        with self._lock:
+            self._failures = 0
+            self._tripped = False
 
     def is_tripped(self):
         with self._lock:
@@ -99,9 +107,9 @@ def collect_site_data(
     for site in sites:
         grids.setdefault(_grid_key(site), []).append(site)
 
-    def fetch_grid(grid):
+    def fetch_grid(grid, retries_override=None):
         nx, ny = grid
-        retries = 1 if breaker.is_tripped() else 3
+        retries = retries_override or (1 if breaker.is_tripped() else 3)
 
         try:
             current = current_fetcher(api_key, nx, ny, retries=retries, breaker=breaker)
@@ -114,7 +122,7 @@ def collect_site_data(
             current = None
 
         # 앞선 실황 호출에서 회로가 트립됐으면 예보는 즉시 재시도 없이 시도.
-        retries = 1 if breaker.is_tripped() else 3
+        retries = retries_override or (1 if breaker.is_tripped() else 3)
         try:
             forecast = forecast_fetcher(api_key, nx, ny, retries=retries, breaker=breaker)
         except CONNECTION_ERRORS as e:
@@ -141,7 +149,28 @@ def collect_site_data(
         if own_executor:
             executor.shutdown(wait=True)
 
-    if breaker.is_tripped():
+    # 다시 받기: GitHub 실행 서버(해외)에서 기상청 서버로 가는 연결이 가끔 끊겨(2026-12-17 확인:
+    # :47 실행 대부분에서 4~7개 격자 ConnectionError, 국내 PC에서는 같은 요청이 모두 성공)
+    # 회로 차단이 켜지면 남은 격자가 재시도 없이 실패했다. 한 격자라도 성공했다면 전면 장애가
+    # 아니므로, 실패한 격자만 동시 요청 없이 하나씩 다시 받는다.
+    def failed(result):
+        current, forecast = result
+        return current is None or not forecast
+
+    retry_grids = [g for g in grids if failed(grid_results.get(g, (None, [])))]
+    any_success = any(not failed(r) for r in grid_results.values())
+    if retry_grids and any_success:
+        print(f"[다시 받기] 실패한 격자 {len(retry_grids)}곳을 하나씩 다시 요청합니다.")
+        for grid in retry_grids:
+            time.sleep(RECOVERY_PAUSE_SEC)
+            _, current, forecast = fetch_grid(grid, retries_override=2)
+            old_current, old_forecast = grid_results.get(grid, (None, []))
+            grid_results[grid] = (current if current is not None else old_current, forecast or old_forecast)
+        still = [g for g in retry_grids if failed(grid_results[g])]
+        print(f"[다시 받기] {len(retry_grids) - len(still)}곳 성공, {len(still)}곳 실패")
+        if len(still) < len(retry_grids):
+            breaker.reset()
+    elif breaker.is_tripped():
         print(
             f"[전면 장애 감지] 연결 실패 누적 {breaker.failure_count()}회 → 이후 호출은 "
             "재시도 없이 조기 종료합니다."

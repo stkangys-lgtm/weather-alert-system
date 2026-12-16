@@ -180,6 +180,43 @@ class CircuitBreakerTests(unittest.TestCase):
         self.assertEqual("20", by_name["good"]["current"]["T1H"])
 
 
+class RecoveryPassTests(unittest.TestCase):
+    """연결이 가끔 끊길 때 회로 차단으로 포기한 격자를 하나씩 다시 받는다(2026-12-17)."""
+
+    def test_failed_grids_are_retried_one_by_one(self):
+        breaker = CircuitBreaker()  # 기본 임계치 3 → 첫 시도에서 트립됨
+        calls = {}
+
+        def flaky_current(api_key, nx, ny, **kwargs):
+            calls[nx] = calls.get(nx, 0) + 1
+            if nx != 50 and calls[nx] == 1:  # 첫 요청만 끊김
+                breaker.record_failure()
+                raise requests.exceptions.ConnectionError("dropped")
+            return {"T1H": str(nx)}
+
+        def forecast(*_, **__):
+            return [{"category": "TMP"}]
+
+        sites = [make_site(f"S{nx}", nx, 100) for nx in (50, 51, 52, 53, 54)]
+        with patch("src.collection.RECOVERY_PAUSE_SEC", 0):
+            results = collect_site_data(sites, api_key="TEST", breaker=breaker,
+                                        current_fetcher=flaky_current, forecast_fetcher=forecast)
+        self.assertTrue(all(r["current"] is not None for r in results))
+        self.assertFalse(breaker.is_tripped())  # 뒤따르는 중기·특보 호출은 정상 재시도
+
+    def test_full_outage_is_not_retried(self):
+        calls = []
+
+        def down(api_key, nx, ny, **kwargs):
+            calls.append(nx)
+            raise requests.exceptions.ConnectionError("down")
+
+        sites = [make_site(f"S{nx}", nx, 100) for nx in (50, 51)]
+        collect_site_data(sites, api_key="TEST", breaker=CircuitBreaker(),
+                          current_fetcher=down, forecast_fetcher=down)
+        self.assertEqual(4, len(calls))  # 격자 2곳 × (실황+예보) 한 번씩만
+
+
 class TimeBudgetTests(unittest.TestCase):
     """전면 장애 상황에서도 예측 가능한 상한 안에 종료되는지 확인한다."""
 
