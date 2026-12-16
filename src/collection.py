@@ -25,6 +25,9 @@ from src.mid_regions import resolve_region_codes
 MAX_WORKERS = 6
 CIRCUIT_BREAKER_THRESHOLD = 3
 RECOVERY_PAUSE_SEC = 1  # 다시 받기 때 요청 사이 쉬는 시간(초)
+RECOVERY_ROUNDS = 3          # 다시 받기 최대 횟수
+RECOVERY_ROUND_GAP_SEC = 15  # 다시 받기 회차 사이 기다림(초)
+RECOVERY_BUDGET_SEC = 240    # 다시 받기 전체 시간 상한(초)
 OUTAGE_WAIT_SEC = 20    # 모든 격자가 실패했을 때 한 번 더 시도하기 전 기다리는 시간(초). None이면 안 기다림
 CONNECTION_ERRORS = (requests.exceptions.ConnectionError, requests.exceptions.Timeout)
 
@@ -173,16 +176,27 @@ def collect_site_data(
             any_success = True
             breaker.reset()
     if retry_grids and any_success:
-        print(f"[다시 받기] 실패한 격자 {len(retry_grids)}곳을 하나씩 다시 요청합니다.")
-        for grid in retry_grids:
-            time.sleep(RECOVERY_PAUSE_SEC)
-            _, current, forecast = fetch_grid(grid, retries_override=2)
-            old_current, old_forecast = grid_results.get(grid, (None, []))
-            grid_results[grid] = (current if current is not None else old_current, forecast or old_forecast)
-        still = [g for g in retry_grids if failed(grid_results[g])]
-        print(f"[다시 받기] {len(retry_grids) - len(still)}곳 성공, {len(still)}곳 실패")
-        if len(still) < len(retry_grids):
-            breaker.reset()
+        deadline = time.monotonic() + RECOVERY_BUDGET_SEC
+        for round_no in range(1, RECOVERY_ROUNDS + 1):
+            if round_no > 1:
+                if time.monotonic() + RECOVERY_ROUND_GAP_SEC > deadline:
+                    break
+                time.sleep(RECOVERY_ROUND_GAP_SEC)
+            print(f"[다시 받기 {round_no}회] 실패한 격자 {len(retry_grids)}곳을 하나씩 다시 요청합니다.")
+            for grid in retry_grids:
+                if time.monotonic() > deadline:
+                    break
+                time.sleep(RECOVERY_PAUSE_SEC)
+                _, current, forecast = fetch_grid(grid, retries_override=2)
+                old_current, old_forecast = grid_results.get(grid, (None, []))
+                grid_results[grid] = (current if current is not None else old_current, forecast or old_forecast)
+            still = [g for g in retry_grids if failed(grid_results[g])]
+            print(f"[다시 받기 {round_no}회] {len(retry_grids) - len(still)}곳 성공, {len(still)}곳 실패")
+            if len(still) < len(retry_grids):
+                breaker.reset()
+            retry_grids = still
+            if not retry_grids:
+                break
     elif breaker.is_tripped():
         print(
             f"[전면 장애 감지] 연결 실패 누적 {breaker.failure_count()}회 → 이후 호출은 "

@@ -182,6 +182,7 @@ class CircuitBreakerTests(unittest.TestCase):
 
 import src.collection as _collection
 _collection.OUTAGE_WAIT_SEC = 0  # 시험에서는 전면 장애 대기 없이
+_collection.RECOVERY_ROUND_GAP_SEC = 0
 
 
 class RecoveryPassTests(unittest.TestCase):
