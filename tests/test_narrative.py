@@ -17,11 +17,16 @@ LATER_RAIN = [hour("2026-09-25T18:00:00+09:00"), hour("2026-09-25T19:00:00+09:00
               hour("2026-09-25T20:00:00+09:00"), hour("2026-09-25T21:00:00+09:00", 2.0, "2", 60)]
 
 
+def flat(text):
+    """줄 나눔을 지운 문안(어절 단위 줄바꿈 위치와 무관하게 문장을 확인)."""
+    return text.replace("\n", " ")
+
+
 def make_view(rain=0.0, wind=1.0, state="ok", as_of="2026-09-25T17:00:00+09:00", hourly=None,
-              warnings=None, name="후포 공공하수처리", short="후포", pty=None):
+              warnings=None, name="후포 공공하수처리", short="후포", pty=None, region=None):
     now = None if state == "missing" else {"temp": 18.6, "feels": 18.6, "rain_mm": rain, "wind": wind, "humidity": 95,
                                            "pty": pty}
-    return {"id": "5355accc", "name": name, "short": short, "state": state,
+    return {"id": "5355accc", "name": name, "short": short, "state": state, "region": region,
             "as_of": None if state == "missing" else as_of, "now": now,
             "hourly": hourly or [], "daily": [], "warnings": warnings or [], "legal": [], "legal_profile": False}
 
@@ -82,8 +87,9 @@ class PreliminaryWarningTests(unittest.TestCase):
 
     def test_notice_says_announced(self):
         text = site_notice(make_view(warnings=[PRE_WIND]))
-        self.assertIn("기상청 강풍 예비특보가 발표되었습니다.", text)
-        self.assertNotIn("발효", text)
+        self.assertIn("다만 기상청 강풍 예비특보가 발표되었습니다.", flat(text))
+        self.assertIn("  : 강풍 예비특보 발표", text)
+        self.assertNotIn("예비특보 발효", text)
 
     def test_national_counts_only_official_warnings_as_in_effect(self):
         text = national_summary([make_view(warnings=[PRE_WIND])], True)
@@ -100,9 +106,9 @@ class MissingSiteWarningTests(unittest.TestCase):
 
     def test_notice_keeps_warning_and_actions(self):
         text = site_notice(make_view(state="missing", warnings=[HEAVY_RAIN_WARNING]))
-        self.assertIn("기상청 호우경보가 발효 중입니다.", text)
-        self.assertIn("후포 공공하수처리 현장은 이번에 관측 자료를 받지 못했습니다.", text)
-        self.assertIn("【수방 안전관리 사항】", text)
+        self.assertIn("  : 호우경보 발효", text)
+        self.assertIn("후포 공공하수처리 현장은 관측 자료를 받지 못했습니다.", text.replace("\n", " "))
+        self.assertIn("ㅇ 배수로, 집수정, 침사지 사전 점검", text)
         self.assertTrue(text.endswith("감사합니다."))
 
     def test_national_keeps_warning_count_without_any_observation(self):
@@ -125,7 +131,7 @@ class OvernightStaleTests(unittest.TestCase):
                          site_summary(self.view(), now=NEXT_MORNING))
 
     def test_notice_labels_forecast_against_today(self):
-        self.assertIn("다만 예보상 7시부터 비(강수확률 60%)", site_notice(self.view(), now=NEXT_MORNING))
+        self.assertIn("▶ 후포 현장 : 7시부터", site_notice(self.view(), now=NEXT_MORNING))
 
     def test_national_names_observation_day(self):
         self.assertTrue(national_summary([self.view(rain=5.6)], True, now=NEXT_MORNING).startswith(
@@ -137,15 +143,15 @@ class PrecipitationTypeTests(unittest.TestCase):
         text = site_summary(make_view(rain=0.0, pty="비", hourly=LATER_RAIN))
         self.assertTrue(text.startswith("지금 시간당 0.1mm 미만(관측)의 빗방울. 예보는 21시 최대 2mm."), text)
         self.assertNotIn("비가 없습니다", text)
-        self.assertIn("현장에 시간당 0.1mm 미만의 빗방울이 관측되고 있습니다.", site_notice(make_view(rain=0.0, pty="비")))
+        self.assertIn("  : 빗방울 관측 중(시간당 0.1mm 미만)", site_notice(make_view(rain=0.0, pty="비")))
 
     def test_snow_is_not_called_rain(self):
         view = make_view(rain=2.0, pty="눈")
         self.assertTrue(site_summary(view).startswith("지금 눈(관측), 1시간 강수량 2mm."), site_summary(view))
         notice = site_notice(view)
-        self.assertIn("후포 공공하수처리 현장에 눈이 관측되고 있습니다(1시간 강수량 2mm).", notice)
+        self.assertIn("후포 현장에 눈이 관측되고 있습니다.", notice.replace("\n", " "))
+        self.assertIn("【금일 기상현황 및 동절기 안전관리】", notice)
         self.assertNotIn("약한 비", notice)
-        self.assertNotIn("【", notice)
 
     def test_national_separates_snow(self):
         sites = [make_view(rain=2.0, pty="눈"), make_view(rain=1.0, pty="비", name="연희·연남동 공공주택", short="연희·연남"),
@@ -163,45 +169,91 @@ class MissingForecastTests(unittest.TestCase):
                          site_summary(make_view(rain=31, hourly=[])))
 
     def test_notice_says_forecast_missing(self):
-        self.assertIn("(기상청 예보 자료 없음)", site_notice(make_view(rain=31, hourly=[])))
-        self.assertIn("(기상청 예보 자료 없음)", site_notice(make_view(hourly=[])))
+        self.assertIn("※ 기상청 예보 자료 없음", site_notice(make_view(rain=31, hourly=[])))
+        self.assertIn("※ 기상청 예보 자료 없음", site_notice(make_view(hourly=[])))
         dry = [hour("2026-09-25T18:00:00+09:00")]
         self.assertNotIn("예보 자료 없음", site_notice(make_view(hourly=dry)))
 
 
+SEOUL, TAEBAEK, GANGNEUNG, HUPO = ("서울특별시 서대문구", "강원특별자치도 태백시", "강원특별자치도 강릉시",
+                                   "경상북도 울진군")
+DRY = [hour("2026-09-25T18:00:00+09:00")]
+SNOW_WARNING = {"kind": "기상특보", "title": "대설주의보", "level": "주의보"}
+
+
 class NationalNoticeTests(unittest.TestCase):
-    def test_rain_and_warning_in_house_style(self):
-        sites = [make_view(rain=31, hourly=HUPO_HOURLY, warnings=[HEAVY_RAIN_WARNING]),
-                 make_view(rain=2.0, name="연희·연남동 공공주택", short="연희·연남"),
-                 make_view(name="오리온수협 목포 김공장", short="목포 김공장")]
+    def test_kakao_style_with_region_groups(self):
+        sites = [make_view(rain=0.5, pty="눈", warnings=[SNOW_WARNING], name="청정고원", short="청정고원", region=TAEBAEK,
+                           hourly=DRY),
+                 make_view(rain=1.0, pty="비", warnings=[SNOW_WARNING], name="동해안", short="동해안", region=GANGNEUNG,
+                           hourly=DRY),
+                 make_view(rain=2.0, pty="비", region=HUPO, hourly=DRY),
+                 make_view(hourly=LATER_RAIN, name="연희·연남동 공공주택", short="연희·연남", region=SEOUL)]
         self.assertEqual("\n".join([
             "■ 공지드립니다.", "",
-            "2026-09-25 17:00 관측 기준 현장 기상 현황을 공유드립니다.",
-            "기상청 호우경보가 후포 현장에 발효 중입니다.",
-            "후포、연희·연남 현장에 비가 관측되고 있으며, 가장 많은 곳은 후포 현장으로 시간당 31mm의 매우 강한 비입니다.",
-            "", "【수방 안전관리 사항】",
-            "ㅇ 배수로 및 침사지 주변 이물질 정비", "ㅇ 토사 유실 우려 구간 덮개 보양", "ㅇ 침수 우려 구역 내 장비 안전지대 이동",
-            "", "각 현장에서는 수방 조치가 실제 이행될 수 있도록 관리하여 주시기 바랍니다.",
-            "", "감사합니다."]), national_notice(sites, True))
+            "금일 기상청 기준, 당사 현장 소재 일부",
+            "지역에 대설주의보가 발효 중입니다.", "",
+            "각 현장에서는 작업 전 강수·적설 상황",
+            "및 기상특보 발효현황을 확인하시고, 수방",
+            "조치 및 대설·결빙 대비 조치를 철저히",
+            "이행하여 주시기 바랍니다.", "",
+            "【금일 기상상황 및 현장 안전관리】", "",
+            "① 당사 현장 관련 특보현황", "",
+            "ㅇ 강원 태백·강릉권", "  : 대설주의보 발효", "  : 눈 관측 중 / 시간당 1mm 비(17시 관측)", "",
+            "② 주요 현장권 기상현황", "",
+            "ㅇ 경북 울진권", "  : 약한 비 관측 중(시간당 2mm)", "",
+            "③ 예상 강수시간", "",
+            "▶ 서울권 : 21시부터", "",
+            "④ 현장 조치사항", "",
+            "ㅇ 배수로, 집수정, 침사지 사전 점검", "ㅇ 양수기 등 수방장비 작동상태 확인",
+            "ㅇ 사면·흙막이·굴착부 등 취약구간 점검", "ㅇ 침수 우려 구역 내 장비 안전지대 이동",
+            "ㅇ TBM 시 대설·결빙 안전수칙 전파", "ㅇ 가설구조물(지붕·캐노피·가설통로)", "   적설 점검 및 보강",
+            "ㅇ 붕괴 우려 장소 작업중지 및 출입통제", "ㅇ 결빙·미끄럼 우려 구간 제설 및 출입통제",
+            "ㅇ 제설자재·장비 보유량 및 가동상태 점검", "ㅇ 비상연락망 유지 및 상황 공유", "",
+            "※ 위험이 판단되는 경우 '작업중지권'을", "   적극 행사하여 주시기 바랍니다.", "",
+            "각 현장에서는 수방 조치 및 대설·결빙",
+            "대비 조치가 형식적으로 운영되지 않도록",
+            "현장 여건에 맞게 관리하여 주시기",
+            "바랍니다.", "",
+            "감사합니다."]), national_notice(sites, True))
 
-    def test_preliminary_is_announced_and_many_sites_are_summarized(self):
-        rainy = [make_view(rain=5 - k, name=f"현장{k}", short=f"현장{k}") for k in range(5)]
-        rainy[1]["warnings"] = [PRE_WIND]
-        text = national_notice(rainy, True)
-        self.assertIn("기상청 강풍 예비특보가 현장1 현장에 발표되었습니다.", text)
-        self.assertIn("현장0、현장1、현장2 등 5개 현장에 비가 관측되고 있으며", text)
+    def test_only_same_warning_is_grouped(self):
+        cold = {"kind": "기상특보", "title": "한파주의보", "level": "주의보"}
+        sites = [make_view(warnings=[SNOW_WARNING], short="청정고원", region=TAEBAEK),
+                 make_view(warnings=[cold], short="동해안", region=GANGNEUNG)]
+        text = national_notice(sites, True)
+        self.assertIn("ㅇ 강원 태백권\n  : 대설주의보 발효", text)
+        self.assertIn("ㅇ 강원 강릉권\n  : 한파주의보 발효\n  : 기온 18.6℃(17시 관측)", text)
+        self.assertIn("ㅇ TBM 시 한랭질환 예방수칙 전파", text)
+        self.assertIn("당사 현장 소재 지역에 대설주의보·한파주의보가", text.replace("\n", " "))
 
-    def test_no_rain_no_warning(self):
+    def test_heat_warning_reports_highest_feels(self):
+        heat = {"kind": "기상특보", "title": "폭염경보", "level": "경보"}
+        text = national_notice([make_view(warnings=[heat], region=SEOUL)], True)
+        self.assertIn("【금일 폭염특보 및 온열질환 예방관리】", text)
+        self.assertIn("  : 체감온도 18.6℃(17시 관측)", text)
+        self.assertIn("ㅇ 체감온도 33℃ 이상 작업장소\n  : 매 2시간 이내 20분 이상 휴식", text)
+
+    def test_no_rain_no_warning_is_short(self):
         text = national_notice([make_view()], True)
-        self.assertIn("비가 관측된 현장은 없습니다.", text)
-        self.assertIn("기상청 특보는 발표되지 않았습니다.", text)
+        self.assertIn("발효 중인 기상특보는 없습니다.", text.replace("\n", " "))
+        self.assertIn("(9/25 17시 관측 기준)", text)
         self.assertNotIn("【", text)
+        self.assertNotIn("ㅇ", text)
 
     def test_all_missing_and_warning_failure(self):
         text = national_notice([make_view(state="missing")], False)
-        self.assertIn("이번 수집에서 관측 자료를 받지 못했습니다.", text)
-        self.assertIn("기상청 특보는 확인하지 못했습니다.", text)
+        self.assertIn("이번 수집에서 관측 자료를 받지 못했습니다.", flat(text))
         self.assertTrue(text.endswith("감사합니다."))
+
+    def test_warning_failure_is_reported(self):
+        text = national_notice([make_view(rain=5, region=HUPO)], False)
+        self.assertIn("※ 기상청 특보는 이번에 확인하지 못했습니다.", text)
+
+    def test_lines_never_split_a_word(self):
+        sites = [make_view(rain=31, warnings=[HEAVY_RAIN_WARNING], region=HUPO)]
+        for line in national_notice(sites, True).split("\n"):
+            self.assertLessEqual(len(line), 26, line)
 
 
 class NationalSummaryTests(unittest.TestCase):
@@ -226,30 +278,29 @@ class NationalSummaryTests(unittest.TestCase):
 
 
 class NoticeTests(unittest.TestCase):
-    def test_rain_notice_in_house_style(self):
+    def test_rain_notice_in_kakao_style(self):
         text = site_notice(make_view(rain=31, hourly=HUPO_HOURLY))
-        self.assertTrue(text.startswith("■ 공지드립니다."))
-        self.assertIn("2026-09-25 17:00 관측 기준, 후포 공공하수처리 현장에 시간당 31mm의 매우 강한 비가 관측되고 있습니다.", text)
-        self.assertIn("(기상청 예보: 20시~내일 1시 1mm 미만)", text)
-        self.assertIn("【수방 안전관리 사항】", text)
-        self.assertIn("ㅇ 배수로 및 침사지 주변 이물질 정비", text)
-        self.assertIn("각 현장에서는 수방 조치가 실제 이행될 수 있도록 관리하여 주시기 바랍니다.", text)
+        self.assertTrue(flat(text).startswith("■ 공지드립니다.  금일 17시 관측 기준, 후포 현장에 비가"), text)
+        self.assertIn("ㅇ 후포 현장\n  : 매우 강한 비 관측 중(시간당 31mm)\n  : 예보 20시~내일 1시 1mm 미만", text)
+        self.assertIn("【금일 기상현황 및 현장 수방관리】", text)
+        self.assertIn("현장에서는 수방 조치가 형식적으로", text)
+        self.assertNotIn("각 현장에서는", text)
         self.assertTrue(text.endswith("감사합니다."))
 
     def test_dry_notice_mentions_later_rain_without_actions(self):
         text = site_notice(make_view(hourly=LATER_RAIN))
-        self.assertIn("현장에는 비가 관측되지 않았습니다.", text)
-        self.assertIn("다만 예보상 21시부터 비(강수확률 60%)가 있으니 작업 계획에 참고하여 주시기 바랍니다.", text)
-        self.assertNotIn("【", text)
+        self.assertIn("▶ 후포 현장 : 21시부터", text)
+        self.assertNotIn("ㅇ", text)
 
     def test_wind_warning_adds_wind_actions(self):
         warning = [{"kind": "기상특보", "title": "강풍주의보", "level": "주의보"}]
         text = site_notice(make_view(wind=12, warnings=warning))
-        self.assertIn("기상청 강풍주의보가 발효 중입니다.", text)
-        self.assertIn("【강풍 대비 안전관리 사항】", text)
+        self.assertIn("  : 강풍주의보 발효\n  : 바람 12m/s(17시 관측)", text)
+        self.assertIn("【금일 강풍특보 및 강풍 안전관리】", text)
+        self.assertIn("ㅇ 강풍 대비 가설물·자재 결속 확인", text)
 
     def test_missing_notice(self):
-        self.assertIn("관측 자료를 받지 못했습니다", site_notice(make_view(state="missing")))
+        self.assertIn("관측 자료를 받지 못했습니다", flat(site_notice(make_view(state="missing"))))
 
 
 class ForbiddenWordTests(unittest.TestCase):

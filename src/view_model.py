@@ -257,7 +257,7 @@ def national_view(sites, warnings_ok, now):
         "max_wind": _top(sites, "wind", "ms"),
         "max_temp": _top(sites, "temp", "c"),
         "summary": narrative.national_summary(sites, warnings_ok, now),
-        "notice": narrative.national_notice(sites, warnings_ok),
+        "notice": narrative.national_notice(sites, warnings_ok, now),
     }
 
 

@@ -248,7 +248,7 @@ class BuildLatestTests(unittest.TestCase):
 
     def test_national_notice_is_published(self):
         notice = build([make_item()])["national"]["notice"]
-        self.assertTrue(notice.startswith("■ 공지드립니다.\n\n2026-09-25 17:00 관측 기준"))
+        self.assertTrue(notice.startswith("■ 공지드립니다.\n\n"))
         self.assertTrue(notice.endswith("감사합니다."))
 
     def test_warning_failure_status(self):
