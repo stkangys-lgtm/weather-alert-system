@@ -35,7 +35,6 @@ NCST_HEADER = [
     "습도(%)", "풍속(m/s)", "판정", "체감온도(°C)", "법정상태",
     "법정근거", "법정확인·조치", "현장실측체감온도(°C)", "현장순간풍속(m/s)",
 ]
-FCST_HEADER = ["기록시각", "현장명", "담당자", "예보일자", "예보시각", "기온(°C)", "강수확률(%)", "하늘상태", "강수형태"]
 
 DOCS_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "docs")
 ANNOUNCEMENT_PATH = os.path.join(DOCS_DIR, "announcement.txt")
@@ -101,25 +100,6 @@ def build_current_weather_rows(collected, now_str):
             measurements.get("apparent_temperature", ""),
             measurements.get("gust_wind_speed", ""),
         ])
-    return rows
-
-
-def build_forecast_rows(collected, now_str):
-    rows = []
-    for item in collected:
-        site = item["site"]
-        for f in item["forecast"]:
-            rows.append([
-                now_str,
-                site["site_name"],
-                site.get("manager", ""),
-                f.get("fcst_date", ""),
-                f.get("fcst_time", ""),
-                f.get("TMP", ""),
-                f.get("POP", ""),
-                f.get("SKY", ""),
-                f.get("PTY", ""),
-            ])
     return rows
 
 
@@ -218,32 +198,28 @@ def update_weather_state(collected, mid_forecasts, generated_at_iso, now_str):
     return current, changes, alert_text
 
 
-def write_sheets_safely(collected, now_str, write_forecast=True):
-    """Sheets 장애가 대시보드와 위험상태 갱신까지 막지 않도록 격리한다."""
+def write_sheets_safely(collected, now_str, now=None):
+    """Sheets 장애가 대시보드와 위험상태 갱신까지 막지 않도록 격리한다.
+
+    기록 구성(연도별 기상기록·폭염기록, 오래된 연도 탭 삭제, 예보 이력 중단)은 src/sheet_records.py.
+    """
     try:
         # 로컬에서 대시보드만 확인할 때 Google 선택 패키지가 없어도 수집·화면 생성을
         # 실행할 수 있도록 실제 Sheets 기록 시점에만 불러온다.
-        from src.sheets_client import append_rows, get_worksheet
+        from src.sheet_records import write_records
+        from src.sheets_client import append_rows, get_or_create, open_spreadsheet
 
-        ncst_ws = get_worksheet(
+        spreadsheet = open_spreadsheet(
             config.GOOGLE_SHEETS_SPREADSHEET_ID,
-            "실시간기록",
             credentials_path=config.GOOGLE_SHEETS_CREDENTIALS_PATH,
             credentials_json=config.GOOGLE_SERVICE_ACCOUNT_JSON,
-            header=NCST_HEADER,
         )
-        append_rows(ncst_ws, build_current_weather_rows(collected, now_str))
-        if write_forecast:
-            fcst_ws = get_worksheet(
-                config.GOOGLE_SHEETS_SPREADSHEET_ID,
-                "예보기록",
-                credentials_path=config.GOOGLE_SHEETS_CREDENTIALS_PATH,
-                credentials_json=config.GOOGLE_SERVICE_ACCOUNT_JSON,
-                header=FCST_HEADER,
-            )
-            append_rows(fcst_ws, build_forecast_rows(collected, now_str))
-        else:
-            print("[예보기록] 보완 실행에서는 중복 적재를 건너뜁니다")
+        removed = write_records(
+            spreadsheet, get_or_create, append_rows, collected, now or datetime.now(),
+            NCST_HEADER, build_current_weather_rows(collected, now_str),
+        )
+        for title in removed:
+            print(f"[Google Sheets] 보관기간이 지난 탭 삭제: {title}")
     except Exception as e:
         print(f"[Google Sheets 오류] 기록은 실패했지만 대시보드 생성은 계속합니다: {e}")
 
@@ -286,7 +262,7 @@ def main():
         f"[알림 전달: {mode_label}] "
         f"발송 {delivery['sent']}건 / 실패 {delivery['failed']}건 / 대기 {delivery['waiting']}건"
     )
-    write_sheets_safely(collected, now_str, write_forecast=run_mode != "backup")
+    write_sheets_safely(collected, now_str, now)
 
     if now.hour in ANNOUNCEMENT_HOURS:
         write_announcement(collected, now_str, mid_forecasts)

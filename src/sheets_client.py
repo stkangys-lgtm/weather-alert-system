@@ -8,18 +8,23 @@ from google.oauth2.service_account import Credentials
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
 
 
-def get_worksheet(spreadsheet_id, worksheet_name, credentials_path=None, credentials_json=None, header=None):
-    """워크시트(탭)를 열거나 없으면 새로 만들어 반환. header가 있으면 빈 시트일 때 첫 줄에 채워 넣음.
-
-    credentials_path(로컬 파일) 또는 credentials_json(문자열, CI 환경변수용) 중 하나를 넘긴다.
-    """
+def open_spreadsheet(spreadsheet_id, credentials_path=None, credentials_json=None):
+    """credentials_path(로컬 파일) 또는 credentials_json(문자열, CI 환경변수용) 중 하나로 파일을 연다."""
     if credentials_json:
         creds = Credentials.from_service_account_info(json.loads(credentials_json), scopes=SCOPES)
     else:
         creds = Credentials.from_service_account_file(credentials_path, scopes=SCOPES)
-    client = gspread.authorize(creds)
-    spreadsheet = client.open_by_key(spreadsheet_id)
+    return gspread.authorize(creds).open_by_key(spreadsheet_id)
 
+
+def get_worksheet(spreadsheet_id, worksheet_name, credentials_path=None, credentials_json=None, header=None):
+    """워크시트(탭)를 열거나 없으면 새로 만들어 반환. header가 있으면 빈 시트일 때 첫 줄에 채워 넣음."""
+    spreadsheet = open_spreadsheet(spreadsheet_id, credentials_path, credentials_json)
+    return get_or_create(spreadsheet, worksheet_name, header)
+
+
+def get_or_create(spreadsheet, worksheet_name, header=None):
+    """열린 파일에서 탭을 열거나 없으면 머리글 폭으로 새로 만든다."""
     try:
         worksheet = spreadsheet.worksheet(worksheet_name)
     except gspread.WorksheetNotFound:
