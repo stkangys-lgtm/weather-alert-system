@@ -85,7 +85,7 @@ def build_current_weather_rows(collected, now_str):
         rows.append([
             now_str,
             site["site_name"],
-            site["manager"],
+            site.get("manager", ""),
             data.get("T1H", ""),
             data.get("PTY", ""),
             data.get("RN1", ""),
@@ -112,7 +112,7 @@ def build_forecast_rows(collected, now_str):
             rows.append([
                 now_str,
                 site["site_name"],
-                site["manager"],
+                site.get("manager", ""),
                 f.get("fcst_date", ""),
                 f.get("fcst_time", ""),
                 f.get("TMP", ""),
