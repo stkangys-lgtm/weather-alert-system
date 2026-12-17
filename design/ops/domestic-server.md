@@ -1,4 +1,24 @@
-# 국내 서버(네이버클라우드)에서 수집하기
+# 국내에서 수집하기(사내 PC 운영 중 · 네이버클라우드 준비안)
+
+## 지금 운영: 사내 PC (2026-12-17~)
+
+네이버클라우드는 공인 IP가 무료 기간에도 월 4,032원이라 사용자 결정으로 보류하고, 업무용 PC에서 수집한다.
+
+- 작업 폴더: `C:\Users\User\Projects\weather-collector\` — `repo\`(수집 전용 사본, 매번 원격 최신본으로 맞춤,
+  `config.py`·`credentials\`를 여기에 둠), `venv\`, `logs\날짜.log`. 개발용 저장소와 따로라서 개발 중인 변경을 건드리지 않는다.
+- 예약: 작업 스케줄러 `WeatherCollector` — 04:17, 04:41~17:41 매시(`scripts/domestic/install_task.ps1`로 등록, 다시 실행하면 덮어씀).
+  **로그인 중일 때만 실행**(비밀번호 저장 안 함). 화면 잠금은 괜찮고, PC가 꺼짐·잠자기·로그아웃이면 GitHub 수집(:47)이 대신한다.
+- 실행 스크립트: `scripts/domestic/run_collect.ps1`(발송 shadow 고정). 기록 확인:
+  `Get-Content $env:USERPROFILE\Projects\weather-collector\logs\<날짜>.log -Encoding UTF8 -Tail 30`
+- 현장 목록을 바꾸면 GitHub Secret `SITES_JSON`, 개발용 `config.py`, **수집 사본 `repo\config.py`** 셋을 함께 바꾼다.
+- 예약 끄기: `Disable-ScheduledTask WeatherCollector` / 지우기: `Unregister-ScheduledTask WeatherCollector`
+- 첫 시험(12/17 16:02): 20곳 모두 연결 실패 없이 수집·게시.
+
+## 네이버클라우드 준비안(보류)
+
+콘솔에 VPC `weather-vpc`(10.0.0.0/16)·서브넷 `weather-public`(10.0.1.0/24)만 만들어 둠(요금 없음). 서버는 만들지 않았다.
+Micro 서버는 2027-09 말까지 무료(그 뒤 월 10,850원), 공인 IP 월 4,032원은 처음부터 과금.
+
 
 2026-12-14부터 GitHub 실행 서버(해외)에서 기상청 서버(apis.data.go.kr)로 가는 연결이 자주 끊긴다
 (12/13까지 0건, 국내 PC에서는 같은 요청이 모두 성공). 다시 받기(`src/collection.py`)로 버티고
