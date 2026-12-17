@@ -23,7 +23,8 @@ def get_worksheet(spreadsheet_id, worksheet_name, credentials_path=None, credent
     try:
         worksheet = spreadsheet.worksheet(worksheet_name)
     except gspread.WorksheetNotFound:
-        worksheet = spreadsheet.add_worksheet(title=worksheet_name, rows=1000, cols=20)
+        # 열 수를 머리글 폭에 맞춘다: 빈 열도 파일 한도(2천만 칸)에 들어가 2026-11-16 기록이 멈췄다.
+        worksheet = spreadsheet.add_worksheet(title=worksheet_name, rows=1000, cols=len(header) if header else 20)
 
     if header:
         existing = worksheet.get_all_values()
