@@ -8,7 +8,7 @@ param([string]$Base = (Split-Path -Parent (Split-Path -Parent (Split-Path -Paren
 $ErrorActionPreference = "Continue"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $env:PYTHONIOENCODING = "utf-8"
-$env:TZ = "Asia/Seoul"
+# TZ는 넣지 않는다: Windows에서는 "Asia/Seoul" 형식을 읽지 못해 git·파이썬 시각이 UTC가 된다(PC가 한국시각이면 충분).
 $env:NOTIFICATION_MODE = "shadow"            # 실제 발송 금지(사용자 승인 전까지)
 if (-not $env:COLLECTION_MODE) { $env:COLLECTION_MODE = "auto" }
 
