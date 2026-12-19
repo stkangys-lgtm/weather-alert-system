@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:47:24+09:00",
+  "updated_at": "2026-12-20T05:47:23+09:00",
   "successful_sites": 20,
   "total_sites": 20,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -33,7 +33,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -56,7 +56,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -79,7 +79,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -102,7 +102,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -136,7 +136,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -159,7 +159,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -182,8 +182,19 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
-      "forecast_risks": [],
+      "observation_id": "20261220-0500",
+      "forecast_risks": [
+        {
+          "date": "12/27(일)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -12°C"
+        },
+        {
+          "date": "12/28(월)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -12°C"
+        }
+      ],
       "legal_signals": [
         {
           "status": "데이터 부족",
@@ -205,7 +216,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -228,7 +239,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -262,7 +273,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -285,7 +296,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -308,7 +319,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -337,7 +348,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -360,7 +371,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -390,14 +401,18 @@
       "weather_warnings": [
         {
           "kind": "예비특보",
-          "title": "12월 20일 새벽(00시~06시)",
-          "phenomenon": "12월 20일 새벽(00시~06시)",
+          "title": "12월 20일 오전(06시~12시)",
+          "phenomenon": "12월 20일 오전(06시~12시)",
           "level": "예비특보",
           "areas": [
-            "경상북도(영덕, 포항, 울진평지, 경주동부)"
+            "경상북도(영덕, 포항, 울진평지, 경주동부)",
+            "경상남도(거제)",
+            "부산",
+            "울산",
+            "전남광주통합시(거문도.초도, 완도여서도)"
           ],
-          "announced_at": "202612200400",
-          "effective_at": "202612200600",
+          "announced_at": "202612200500",
+          "effective_at": "202612200700",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 경주동부)"
           ]
@@ -409,7 +424,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -439,14 +454,14 @@
       "weather_warnings": [
         {
           "kind": "예비특보",
-          "title": "12월 20일 아침(06시~09시)",
-          "phenomenon": "12월 20일 아침(06시~09시)",
+          "title": "12월 20일 오전(09시~12시)",
+          "phenomenon": "12월 20일 오전(09시~12시)",
           "level": "예비특보",
           "areas": [
             "강원도(태백, 동해산지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
           ],
-          "announced_at": "202612200400",
-          "effective_at": "202612200600",
+          "announced_at": "202612200500",
+          "effective_at": "202612200700",
           "matched_areas": [
             "강원도(태백, 동해산지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
           ]
@@ -458,7 +473,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -492,7 +507,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [
         {
           "date": "12/20(일)",
@@ -526,7 +541,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -549,7 +564,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261220-0400",
+      "observation_id": "20261220-0500",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -569,17 +584,31 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-20T04:47:24+09:00",
-  "last_change_at": "2026-12-20T04:47:24+09:00",
+  "last_success_at": "2026-12-20T05:47:23+09:00",
+  "last_change_at": "2026-12-20T05:47:23+09:00",
   "last_changes": [
     {
-      "site_name": "전 현장",
-      "type": "기상특보 수집 정상화",
-      "from_level": "수집 장애",
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
       "to_level": "정상",
-      "categories": [],
+      "categories": [
+        "한파 가능"
+      ],
       "reasons": [
-        "기상청 특보 API 수신이 정상화되었습니다."
+        "12/27(일) 아침 최저 -12°C"
+      ]
+    },
+    {
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "한파 가능"
+      ],
+      "reasons": [
+        "12/28(월) 아침 최저 -12°C"
       ]
     },
     {
@@ -588,8 +617,18 @@
       "from_level": null,
       "to_level": "예비특보",
       "categories": [
-        "12월 20일 새벽(00시~06시)"
+        "12월 20일 오전(06시~12시)"
       ],
+      "reasons": [
+        "12월 20일 오전(06시~12시) · 경상북도(영덕, 포항, 울진평지, 경주동부)"
+      ]
+    },
+    {
+      "site_name": "후포 공공하수처리",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
         "12월 20일 새벽(00시~06시) · 경상북도(영덕, 포항, 울진평지, 경주동부)"
       ]
@@ -600,8 +639,18 @@
       "from_level": null,
       "to_level": "예비특보",
       "categories": [
-        "12월 20일 아침(06시~09시)"
+        "12월 20일 오전(09시~12시)"
       ],
+      "reasons": [
+        "12월 20일 오전(09시~12시) · 강원도(태백, 동해산지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
         "12월 20일 아침(06시~09시) · 강원도(태백, 동해산지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
       ]
