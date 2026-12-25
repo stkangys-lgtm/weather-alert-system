@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:47:25+09:00",
+  "updated_at": "2026-12-25T10:47:28+09:00",
   "successful_sites": 20,
   "total_sites": 20,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -33,7 +33,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -56,7 +56,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -90,7 +90,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -119,7 +119,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/25(금)",
@@ -148,7 +148,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -182,7 +182,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/25(금)",
@@ -226,17 +226,32 @@
           "phenomenon": "12월 25일 오후(12시~18시)",
           "level": "예비특보",
           "areas": [
-            "서해5도(연평도.우도)",
             "충청남도(태안, 당진, 서산, 서천, 보령(도서제외), 홍성서부)",
-            "전북자치도(고창, 김제, 부안(위도면 제외), 부안위도면, 군산(옥도면 제외), 군산옥도면(어청도 제외))",
-            "제주도(추자도 제외)",
-            "인천(옹진, 인천영종)",
+            "전북자치도(고창, 김제, 부안(위도면 제외), 군산(옥도면 제외))",
+            "제주도(제주도산지, 제주시북부, 제주시중산간, 서귀포시남부, 서귀포시중산간)",
             "전남광주통합시(보성, 여수, 광양, 순천, 장흥, 강진, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
           ],
-          "announced_at": "202612250810",
-          "effective_at": "202612251000",
+          "announced_at": "202612251000",
+          "effective_at": "202612251200",
           "matched_areas": [
             "전남광주통합시(보성, 여수, 광양, 순천, 장흥, 강진, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
+          ]
+        },
+        {
+          "kind": "예비특보",
+          "title": "12월 25일 밤(18시~24시)",
+          "phenomenon": "12월 25일 밤(18시~24시)",
+          "level": "예비특보",
+          "areas": [
+            "충청남도(서천, 보령(도서제외), 보령도서)",
+            "전북자치도(고창, 김제, 임실, 순창, 정읍, 부안(위도면 제외), 부안위도면, 군산(옥도면 제외), 군산옥도면(어청도 제외), 군산어청도)",
+            "제주도(제주도산지)",
+            "전남광주통합시(광주서부, 광주동부, 담양, 장성, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 영광(낙월면 제외), 영광낙월면, 나주동남부, 나주서북부, 해남북부, 해남남부, 무안북부, 무안남부)"
+          ],
+          "announced_at": "202612251000",
+          "effective_at": "202612251200",
+          "matched_areas": [
+            "전남광주통합시(광주서부, 광주동부, 담양, 장성, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 영광(낙월면 제외), 영광낙월면, 나주동남부, 나주서북부, 해남북부, 해남남부, 무안북부, 무안남부)"
           ]
         }
       ],
@@ -246,7 +261,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -280,7 +295,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -314,7 +329,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -337,7 +352,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -371,7 +386,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/25(금)",
@@ -405,7 +420,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -439,7 +454,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -473,7 +488,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -496,7 +511,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/25(금)",
@@ -535,7 +550,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -558,7 +573,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -592,7 +607,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/25(금)",
@@ -626,7 +641,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261225-0900",
+      "observation_id": "20261225-1000",
       "forecast_risks": [
         {
           "date": "12/27(일)",
@@ -657,19 +672,9 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-25T09:47:25+09:00",
-  "last_change_at": "2026-12-25T08:47:12+09:00",
+  "last_success_at": "2026-12-25T10:47:28+09:00",
+  "last_change_at": "2026-12-25T10:47:28+09:00",
   "last_changes": [
-    {
-      "site_name": "전 현장",
-      "type": "기상특보 수집 정상화",
-      "from_level": "수집 장애",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": [
-        "기상청 특보 API 수신이 정상화되었습니다."
-      ]
-    },
     {
       "site_name": "오리온수협 목포 김공장",
       "type": "예비특보 발표",
@@ -678,6 +683,28 @@
       "categories": [
         "12월 25일 오후(12시~18시)"
       ],
+      "reasons": [
+        "12월 25일 오후(12시~18시) · 전남광주통합시(보성, 여수, 광양, 순천, 장흥, 강진, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "예비특보 발표",
+      "from_level": null,
+      "to_level": "예비특보",
+      "categories": [
+        "12월 25일 밤(18시~24시)"
+      ],
+      "reasons": [
+        "12월 25일 밤(18시~24시) · 전남광주통합시(광주서부, 광주동부, 담양, 장성, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 영광(낙월면 제외), 영광낙월면, 나주동남부, 나주서북부, 해남북부, 해남남부, 무안북부, 무안남부)"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "예비특보 변경",
+      "from_level": "예비특보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
         "12월 25일 오후(12시~18시) · 전남광주통합시(보성, 여수, 광양, 순천, 장흥, 강진, 영암, 함평, 목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광(낙월면 제외), 영광낙월면, 고흥북부, 고흥남부, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 무안남부)"
       ]
