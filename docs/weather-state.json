@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T05:47:31+09:00",
+  "updated_at": "2026-12-28T06:47:25+09:00",
   "successful_sites": 20,
   "total_sites": 20,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -49,7 +49,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -88,7 +88,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -104,16 +104,6 @@
           "date": "1/1(금)",
           "kind": "강수 예상",
           "detail": "눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "1/2(토)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
-        },
-        {
-          "date": "1/3(일)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -137,7 +127,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -153,16 +143,6 @@
           "date": "1/1(금)",
           "kind": "강수 예상",
           "detail": "눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "1/2(토)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
-        },
-        {
-          "date": "1/3(일)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -186,7 +166,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -215,7 +195,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -254,7 +234,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -283,7 +263,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -322,14 +302,13 @@
           "phenomenon": "대설",
           "level": "주의보",
           "areas": [
-            "경기도(연천, 포천, 가평)",
-            "강원도(철원, 화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)",
+            "강원도(화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)",
             "전북자치도(완주, 진안, 무주)"
           ],
-          "announced_at": "202612280545",
-          "effective_at": "202612280600",
+          "announced_at": "202612280630",
+          "effective_at": "202612280800",
           "matched_areas": [
-            "강원도(철원, 화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)"
+            "강원도(화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)"
           ]
         }
       ],
@@ -339,7 +318,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -355,16 +334,6 @@
           "date": "1/1(금)",
           "kind": "강수 예상",
           "detail": "눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "1/2(토)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
-        },
-        {
-          "date": "1/3(일)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -388,7 +357,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -417,7 +386,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -456,7 +425,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -490,7 +459,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -529,7 +498,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -568,7 +537,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -600,8 +569,8 @@
             "강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)",
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
           ],
-          "announced_at": "202612280545",
-          "effective_at": "202612280600",
+          "announced_at": "202612280630",
+          "effective_at": "202612280800",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
           ]
@@ -613,7 +582,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -655,8 +624,8 @@
             "강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)",
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
           ],
-          "announced_at": "202612280545",
-          "effective_at": "202612280600",
+          "announced_at": "202612280630",
+          "effective_at": "202612280800",
           "matched_areas": [
             "강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
           ]
@@ -668,7 +637,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -697,7 +666,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -731,7 +700,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -765,7 +734,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-0500",
+      "observation_id": "20261228-0600",
       "forecast_risks": [
         {
           "date": "12/28(월)",
@@ -781,16 +750,6 @@
           "date": "1/1(금)",
           "kind": "강수 예상",
           "detail": "눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "1/2(토)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
-        },
-        {
-          "date": "1/3(일)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -811,19 +770,9 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-28T05:47:31+09:00",
-  "last_change_at": "2026-12-28T05:47:31+09:00",
+  "last_success_at": "2026-12-28T06:47:25+09:00",
+  "last_change_at": "2026-12-28T06:47:25+09:00",
   "last_changes": [
-    {
-      "site_name": "전 현장",
-      "type": "기상특보 수집 정상화",
-      "from_level": "수집 장애",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": [
-        "기상청 특보 API 수신이 정상화되었습니다."
-      ]
-    },
     {
       "site_name": "화천군부대 시설공사",
       "type": "기상특보 발효",
@@ -833,19 +782,17 @@
         "대설"
       ],
       "reasons": [
-        "대설주의보 · 강원도(철원, 화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)"
+        "대설주의보 · 강원도(화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)"
       ]
     },
     {
-      "site_name": "뇌죽천 하천재해예방",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
+      "site_name": "화천군부대 시설공사",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
-        "12/28(월) 눈 예보, 강수확률 최고 60%"
+        "대설주의보 · 강원도(철원, 화천, 춘천, 고성산지, 홍천평지, 홍천산지, 양구산지, 인제평지, 인제산지)"
       ]
     },
     {
@@ -861,15 +808,13 @@
       ]
     },
     {
-      "site_name": "동해안 바닷가 자동차길",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
+      "site_name": "후포 공공하수처리",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
-        "12/28(월) 눈 예보, 강수확률 최고 60%"
+        "건조주의보 · 경상북도(영덕, 포항, 울진평지, 울진산지)"
       ]
     },
     {
@@ -880,6 +825,16 @@
       "categories": [
         "건조"
       ],
+      "reasons": [
+        "건조주의보 · 강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
+      ]
+    },
+    {
+      "site_name": "동해안 바닷가 자동차길",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
       "reasons": [
         "건조주의보 · 강원도(동해평지, 삼척평지, 속초평지, 고성평지, 양양평지, 강릉평지)"
       ]
