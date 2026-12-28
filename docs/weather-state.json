@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:28:57+09:00",
+  "updated_at": "2026-12-29T04:17:29+09:00",
   "successful_sites": 20,
   "total_sites": 20,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -39,7 +39,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -68,7 +68,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -97,7 +97,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -126,7 +126,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -155,7 +155,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -184,7 +184,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -194,7 +194,7 @@
         {
           "date": "12/31(목)",
           "kind": "강풍 유의 예상",
-          "detail": "최대풍속 11.6m/s"
+          "detail": "최대풍속 11.3m/s"
         },
         {
           "date": "1/1(금)",
@@ -204,7 +204,7 @@
         {
           "date": "1/1(금)",
           "kind": "강풍 유의 예상",
-          "detail": "최대풍속 11.3m/s"
+          "detail": "최대풍속 11.1m/s"
         }
       ],
       "legal_signals": [
@@ -228,12 +228,32 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
           "kind": "강수 예상",
           "detail": "눈/비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "1/2(토)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -13°C"
+        },
+        {
+          "date": "1/3(일)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -14°C"
+        },
+        {
+          "date": "1/5(화)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -12°C"
+        },
+        {
+          "date": "1/6(수)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -272,7 +292,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -301,7 +321,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -330,7 +350,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -359,7 +379,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -393,12 +413,22 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
           "kind": "강수 예상",
           "detail": "눈/비/비/눈 예보, 강수확률 최고 60%"
+        },
+        {
+          "date": "1/2(토)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -12°C"
+        },
+        {
+          "date": "1/3(일)",
+          "kind": "한파 가능",
+          "detail": "아침 최저 -13°C"
         }
       ],
       "legal_signals": [
@@ -422,22 +452,12 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
           "kind": "강수 예상",
           "detail": "비/비/눈 예보, 강수확률 최고 60%"
-        },
-        {
-          "date": "1/2(토)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
-        },
-        {
-          "date": "1/3(일)",
-          "kind": "한파 가능",
-          "detail": "아침 최저 -12°C"
         }
       ],
       "legal_signals": [
@@ -461,7 +481,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -506,7 +526,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -551,7 +571,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -580,7 +600,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -609,13 +629,8 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
-        {
-          "date": "12/28(월)",
-          "kind": "강수 예상",
-          "detail": "비/눈 예보, 강수확률 최고 60%"
-        },
         {
           "date": "12/31(목)",
           "kind": "강수 예상",
@@ -624,12 +639,12 @@
         {
           "date": "12/31(목)",
           "kind": "강풍 유의 예상",
-          "detail": "최대풍속 12.7m/s"
+          "detail": "최대풍속 12.5m/s"
         },
         {
           "date": "1/1(금)",
           "kind": "강풍 유의 예상",
-          "detail": "최대풍속 11.3m/s"
+          "detail": "최대풍속 11.0m/s"
         }
       ],
       "legal_signals": [
@@ -653,7 +668,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20261228-2000",
+      "observation_id": "20261229-0300",
       "forecast_risks": [
         {
           "date": "12/31(목)",
@@ -679,11 +694,59 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2026-12-28T21:28:57+09:00",
-  "last_change_at": "2026-12-28T21:28:57+09:00",
+  "last_success_at": "2026-12-29T04:17:29+09:00",
+  "last_change_at": "2026-12-29T04:17:29+09:00",
   "last_changes": [
     {
-      "site_name": "단월정수장 시설공사",
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "한파 가능"
+      ],
+      "reasons": [
+        "1/2(토) 아침 최저 -13°C"
+      ]
+    },
+    {
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "한파 가능"
+      ],
+      "reasons": [
+        "1/3(일) 아침 최저 -14°C"
+      ]
+    },
+    {
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "한파 가능"
+      ],
+      "reasons": [
+        "1/5(화) 아침 최저 -12°C"
+      ]
+    },
+    {
+      "site_name": "화천군부대 시설공사",
+      "type": "새 예보 위험",
+      "from_level": null,
+      "to_level": "정상",
+      "categories": [
+        "한파 가능"
+      ],
+      "reasons": [
+        "1/6(수) 아침 최저 -12°C"
+      ]
+    },
+    {
+      "site_name": "산솔면 하수처리장",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "정상",
@@ -695,7 +758,7 @@
       ]
     },
     {
-      "site_name": "단월정수장 시설공사",
+      "site_name": "산솔면 하수처리장",
       "type": "새 예보 위험",
       "from_level": null,
       "to_level": "정상",
@@ -703,16 +766,8 @@
         "한파 가능"
       ],
       "reasons": [
-        "1/3(일) 아침 최저 -12°C"
+        "1/3(일) 아침 최저 -13°C"
       ]
-    },
-    {
-      "site_name": "송산그린시티 용수공급시설",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
     }
   ]
 }
