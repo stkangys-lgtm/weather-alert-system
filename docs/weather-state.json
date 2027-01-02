@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:17:22+09:00",
+  "updated_at": "2027-01-02T14:47:24+09:00",
   "successful_sites": 20,
   "total_sites": 20,
   "collection_status": "healthy",
@@ -10,7 +10,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/4(월)",
@@ -48,7 +48,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "충청북도"
@@ -61,7 +61,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/4(월)",
@@ -99,7 +99,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "충청북도"
@@ -112,7 +112,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -155,7 +155,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "서울"
@@ -168,7 +168,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -211,7 +211,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "서울"
@@ -224,7 +224,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -247,7 +247,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -290,7 +290,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경기도"
@@ -300,14 +300,10 @@
       "weather_warnings_available": true
     },
     "오리온수협 목포 김공장": {
-      "level": "주의",
-      "categories": [
-        "강풍"
-      ],
-      "reasons": [
-        "시스템 선제알림(주의) · 풍속 10.2m/s"
-      ],
-      "observation_id": "20270102-1300",
+      "level": "정상",
+      "categories": [],
+      "reasons": [],
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -338,12 +334,13 @@
           "areas": [
             "서해5도(백령도.대청도)",
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)",
+            "전북자치도(군산어청도)",
             "경상북도(영덕, 포항, 영양산지, 봉화산지, 울진평지, 울진산지, 경주중북부, 경주동부, 경주남부, 경주서부)",
             "제주도(제주시서부, 제주시북부, 제주시동부, 제주시중산간, 서귀포시서부)",
             "전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)",
             "울릉도.독도"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)"
@@ -356,7 +353,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/4(월)",
@@ -394,7 +391,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "강원도(태백, 영월, 횡성, 원주, 화천, 춘천, 동해산지, 속초산지, 양양산지, 평창평지, 평창산지, 강릉산지, 정선평지, 정선산지, 홍천평지, 양구평지, 인제평지, 인제산지)"
@@ -407,7 +404,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -450,7 +447,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "서울"
@@ -463,7 +460,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -495,7 +492,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경상북도(상주, 문경, 예천, 영주, 의성, 청송, 안동북부, 안동동남부, 안동서부, 영양평지, 영양산지, 봉화평지, 울진산지)"
@@ -508,7 +505,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -551,7 +548,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경기도"
@@ -564,7 +561,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/2(토)",
@@ -598,7 +595,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/4(월)",
@@ -636,7 +633,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "강원도(태백, 영월, 횡성, 원주, 화천, 춘천, 동해산지, 속초산지, 양양산지, 평창평지, 평창산지, 강릉산지, 정선평지, 정선산지, 홍천평지, 양구평지, 인제평지, 인제산지)"
@@ -649,7 +646,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/4(월)",
@@ -687,7 +684,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "충청북도"
@@ -700,7 +697,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -725,12 +722,13 @@
           "areas": [
             "서해5도(백령도.대청도)",
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)",
+            "전북자치도(군산어청도)",
             "경상북도(영덕, 포항, 영양산지, 봉화산지, 울진평지, 울진산지, 경주중북부, 경주동부, 경주남부, 경주서부)",
             "제주도(제주시서부, 제주시북부, 제주시동부, 제주시중산간, 서귀포시서부)",
             "전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)",
             "울릉도.독도"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경상북도(영덕, 포항, 영양산지, 봉화산지, 울진평지, 울진산지, 경주중북부, 경주동부, 경주남부, 경주서부)"
@@ -747,7 +745,7 @@
             "부산",
             "울산"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경상북도(영덕, 포항, 울진평지, 울진산지)"
@@ -760,7 +758,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -785,12 +783,13 @@
           "areas": [
             "서해5도(백령도.대청도)",
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)",
+            "전북자치도(군산어청도)",
             "경상북도(영덕, 포항, 영양산지, 봉화산지, 울진평지, 울진산지, 경주중북부, 경주동부, 경주남부, 경주서부)",
             "제주도(제주시서부, 제주시북부, 제주시동부, 제주시중산간, 서귀포시서부)",
             "전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)",
             "울릉도.독도"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 고성산지, 양양평지, 양양산지, 평창산지, 강릉평지, 강릉산지, 정선산지, 홍천산지, 인제산지)"
@@ -811,7 +810,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "강원도(태백, 영월, 횡성, 원주, 화천, 춘천, 동해산지, 속초산지, 양양산지, 평창평지, 평창산지, 강릉산지, 정선평지, 정선산지, 홍천평지, 양구평지, 인제평지, 인제산지)"
@@ -828,7 +827,7 @@
             "부산",
             "울산"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "강원도(동해평지, 동해산지, 삼척평지, 삼척산지, 속초평지, 속초산지, 고성평지, 양양평지, 강릉평지)"
@@ -841,7 +840,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -864,7 +863,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [],
       "legal_signals": [
         {
@@ -896,7 +895,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경상북도(상주, 문경, 예천, 영주, 의성, 청송, 안동북부, 안동동남부, 안동서부, 영양평지, 영양산지, 봉화평지, 울진산지)"
@@ -909,7 +908,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -952,7 +951,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "경기도"
@@ -965,7 +964,7 @@
       "level": "정상",
       "categories": [],
       "reasons": [],
-      "observation_id": "20270102-1300",
+      "observation_id": "20270102-1400",
       "forecast_risks": [
         {
           "date": "1/3(일)",
@@ -1008,7 +1007,7 @@
             "인천(옹진 제외)",
             "세종(세종북부)"
           ],
-          "announced_at": "202701021330",
+          "announced_at": "202701021430",
           "effective_at": "202701022100",
           "matched_areas": [
             "서울"
@@ -1018,40 +1017,10 @@
       "weather_warnings_available": true
     }
   },
-  "last_success_at": "2027-01-02T14:17:22+09:00",
-  "last_change_at": "2027-01-02T14:17:22+09:00",
+  "last_success_at": "2027-01-02T14:47:24+09:00",
+  "last_change_at": "2027-01-02T14:47:24+09:00",
   "last_changes": [
     {
-      "site_name": "전 현장",
-      "type": "기상특보 수집 정상화",
-      "from_level": "수집 장애",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": [
-        "기상청 특보 API 수신이 정상화되었습니다."
-      ]
-    },
-    {
-      "site_name": "오리온 진천신공장",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
-      "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "오리온 진천신공장",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "1/4(월) 눈 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
       "site_name": "오리온 진천신공장",
       "type": "기상특보 발효",
       "from_level": null,
@@ -1064,23 +1033,13 @@
       ]
     },
     {
-      "site_name": "오리온 진천 기숙사",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
+      "site_name": "오리온 진천신공장",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
       "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "오리온 진천 기숙사",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
       "reasons": [
-        "1/4(월) 눈 예보, 강수확률 최고 60%"
+        "한파주의보 · 충청북도"
       ]
     },
     {
@@ -1096,35 +1055,13 @@
       ]
     },
     {
-      "site_name": "연희·연남동 공공주택",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
+      "site_name": "오리온 진천 기숙사",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
       "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "연희·연남동 공공주택",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
       "reasons": [
-        "1/3(일) 눈 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "연희·연남동 공공주택",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "1/4(월) 눈 예보, 강수확률 최고 60%"
+        "한파주의보 · 충청북도"
       ]
     },
     {
@@ -1140,35 +1077,13 @@
       ]
     },
     {
-      "site_name": "LX 논현 업무시설",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
+      "site_name": "연희·연남동 공공주택",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
       "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "LX 논현 업무시설",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
       "reasons": [
-        "1/3(일) 눈 예보, 강수확률 최고 60%"
-      ]
-    },
-    {
-      "site_name": "LX 논현 업무시설",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
-      "reasons": [
-        "1/4(월) 눈 예보, 강수확률 최고 60%"
+        "한파주의보 · 서울"
       ]
     },
     {
@@ -1184,47 +1099,135 @@
       ]
     },
     {
-      "site_name": "양산 부산대병원",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
+      "site_name": "LX 논현 업무시설",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "한파주의보 · 서울"
+      ]
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "한파"
+      ],
+      "reasons": [
+        "한파주의보 · 경기도"
+      ]
+    },
+    {
+      "site_name": "군포복합개발",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "한파주의보 · 경기도"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "위험 해제",
+      "from_level": "주의",
       "to_level": "정상",
       "categories": [],
       "reasons": []
     },
     {
-      "site_name": "군포복합개발",
-      "type": "수집 정상화",
-      "from_level": "데이터없음",
-      "to_level": "정상",
+      "site_name": "오리온수협 목포 김공장",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "강풍"
+      ],
+      "reasons": [
+        "강풍주의보 · 전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)"
+      ]
+    },
+    {
+      "site_name": "오리온수협 목포 김공장",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
       "categories": [],
-      "reasons": []
-    },
-    {
-      "site_name": "군포복합개발",
-      "type": "새 예보 위험",
-      "from_level": null,
-      "to_level": "정상",
-      "categories": [
-        "강수 예상"
-      ],
       "reasons": [
-        "1/3(일) 눈 예보, 강수확률 최고 60%"
+        "강풍주의보 · 전남광주통합시(목포, 신안(흑산면 제외), 진도, 거문도.초도, 영광낙월면, 해남북부, 해남남부, 완도(여서도 제외), 완도여서도, 무안북부, 흑산도.홍도)"
       ]
     },
     {
-      "site_name": "군포복합개발",
-      "type": "새 예보 위험",
+      "site_name": "화천군부대 시설공사",
+      "type": "기상특보 발효",
       "from_level": null,
-      "to_level": "정상",
+      "to_level": "주의보",
       "categories": [
-        "강수 예상"
+        "한파"
       ],
       "reasons": [
-        "1/4(월) 눈 예보, 강수확률 최고 60%"
+        "한파주의보 · 강원도(태백, 영월, 횡성, 원주, 화천, 춘천, 동해산지, 속초산지, 양양산지, 평창평지, 평창산지, 강릉산지, 정선평지, 정선산지, 홍천평지, 양구평지, 인제평지, 인제산지)"
       ]
     },
     {
-      "site_name": "군포복합개발",
+      "site_name": "화천군부대 시설공사",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "한파주의보 · 강원도(태백, 영월, 횡성, 원주, 화천, 춘천, 동해산지, 속초산지, 양양산지, 평창평지, 평창산지, 강릉산지, 정선평지, 정선산지, 홍천평지, 양구평지, 인제평지, 인제산지)"
+      ]
+    },
+    {
+      "site_name": "반얀트리호텔 근생동",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "한파"
+      ],
+      "reasons": [
+        "한파주의보 · 서울"
+      ]
+    },
+    {
+      "site_name": "반얀트리호텔 근생동",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "한파주의보 · 서울"
+      ]
+    },
+    {
+      "site_name": "포항~안동2 국도건설공사",
+      "type": "기상특보 발효",
+      "from_level": null,
+      "to_level": "주의보",
+      "categories": [
+        "한파"
+      ],
+      "reasons": [
+        "한파주의보 · 경상북도(상주, 문경, 예천, 영주, 의성, 청송, 안동북부, 안동동남부, 안동서부, 영양평지, 영양산지, 봉화평지, 울진산지)"
+      ]
+    },
+    {
+      "site_name": "포항~안동2 국도건설공사",
+      "type": "기상특보 해제",
+      "from_level": "주의보",
+      "to_level": "해제",
+      "categories": [],
+      "reasons": [
+        "한파주의보 · 경상북도(상주, 문경, 예천, 영주, 의성, 청송, 안동북부, 안동동남부, 안동서부, 영양평지, 영양산지, 봉화평지, 울진산지)"
+      ]
+    },
+    {
+      "site_name": "시흥능곡 주변도로",
       "type": "기상특보 발효",
       "from_level": null,
       "to_level": "주의보",
